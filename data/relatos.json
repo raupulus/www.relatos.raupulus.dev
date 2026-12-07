@@ -1,5 +1,257 @@
 [
   {
+    "id": "0064",
+    "slug": "el-huesped-de-la-habitacion-208",
+    "pagina_url": "relatos/0064-el-huesped-de-la-habitacion-208.html",
+    "titulo": "El huésped de la habitación 208",
+    "sinopsis": "Son las dos de la madrugada cuando un huésped irrumpe furioso en la recepción de un hotel urbano asegurando que alguien acaba de intentar entrar en su cuarto. Solo en el turno de noche y sin respuesta del responsable de guardia, David Molina descubre en el ordenador un registro inquietante de tarjeta maestra y sube al pasillo de la segunda planta para comprobar la puerta, donde le aguarda un enfrentamiento inesperado y una grabación de seguridad que nadie había previsto.",
+    "categoria": "drama",
+    "categoria_nombre": "Drama",
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "palabras": 1878,
+    "lectura_min": 9,
+    "duracion_audio": "11:17",
+    "duracion_segundos": 677.2,
+    "youtube_id": "GwNiHKU7utY",
+    "youtube_url": "https://www.youtube.com/watch?v=GwNiHKU7utY",
+    "portada": "assets/images/portadas/0064-el-huesped-de-la-habitacion-208.webp",
+    "personajes": [
+      {
+        "id": "0064-p1",
+        "nombre": "David Molina",
+        "rol": "protagonista",
+        "rasgos": "veintiocho años, complexión media delgada, cabello castaño oscuro corto peinado de lado, rostro joven con barba muy corta recortada, ojos castaños atentos, chaqueta de traje azul marino oscuro con placa plateada en la solapa, camisa blanca, corbata burdeos lisa, pantalón azul marino y zapatos negros de vestir; educado, paciente y acostumbrado a cubrir en solitario las madrugadas del hotel.",
+        "motivacion": "calmar al cliente sin escándalos y resolver la incidencia en el pasillo antes de que el conflicto despierte a toda la planta o acabe en denuncia.",
+        "conflicto": "carece de vigilante nocturno y de apoyo inmediato cuando una discusión entre dos clientes se vuelve física en un pasillo estrecho.",
+        "avatar_cabeza": "assets/images/avatars/0064-personaje-01-david-molina-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0064-personaje-01-david-molina-cuerpo.webp"
+      },
+      {
+        "id": "0064-p2",
+        "nombre": "Marcos Delgado",
+        "rol": "personaje secundario clave",
+        "rasgos": "cuarenta y cuatro años, complexión fuerte y ancha, cabello negro corto con entradas y primeras canas, cejas gruesas, barba corta descuidada, chaquetón oscuro abierto sobre camiseta gris de dormir, pantalón de chándal oscuro y zapatillas deportivas negras; impulsivo, desconfiado y alterado tras despertarse creyendo que alguien entraba en su habitación.",
+        "motivacion": "exigir una explicación inmediata delante de la puerta y asegurarse de que nadie ha manipulado sus pertenencias.",
+        "conflicto": "pierde el control al toparse con otro hombre reclamando la misma habitación y empuja a David en mitad de la pelea.",
+        "avatar_cabeza": "assets/images/avatars/0064-personaje-02-marcos-delgado-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0064-personaje-02-marcos-delgado-cuerpo.webp"
+      },
+      {
+        "id": "0064-p3",
+        "nombre": "Héctor Prieto",
+        "rol": "contrapunto",
+        "rasgos": "treinta y nueve años, estatura alta, complexión atlética, cabello castaño corto bien peinado, rostro afeitado con expresión cansada e irritable, abrigo largo de paño gris marengo sobre camisa azul clara desabrochada sin corbata, pantalón oscuro y zapatos marrones, llevando una maleta de cabina negra con ruedas y su teléfono móvil; viajero de negocios agotado por un vuelo retrasado que se niega a ser tratado como un intruso.",
+        "motivacion": "entrar por fin a descansar en la habitación que figura en su reserva confirmada.",
+        "conflicto": "al sentirse acorralado y acusado a gritos en el pasillo, golpea la hoja acristalada de la puerta cortafuegos y huye escaleras abajo al ver la sangre.",
+        "avatar_cabeza": "assets/images/avatars/0064-personaje-03-hector-prieto-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0064-personaje-03-hector-prieto-cuerpo.webp"
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "El timbre de las dos y tres",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:00."
+      },
+      {
+        "tiempo": "00:31",
+        "segundos": 31,
+        "titulo": "La queja de la habitación 208",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:31."
+      },
+      {
+        "tiempo": "01:06",
+        "segundos": 66,
+        "titulo": "Tarjeta maestra número cuatro",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:06."
+      },
+      {
+        "tiempo": "01:34",
+        "segundos": 94,
+        "titulo": "Una lectura imposible",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:34."
+      },
+      {
+        "tiempo": "01:53",
+        "segundos": 113,
+        "titulo": "El ultimátum en recepción",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:53."
+      },
+      {
+        "tiempo": "02:23",
+        "segundos": 143,
+        "titulo": "El teléfono que nadie contesta",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:23."
+      },
+      {
+        "tiempo": "02:51",
+        "segundos": 171,
+        "titulo": "Dejar el mostrador vacío",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:51."
+      },
+      {
+        "tiempo": "03:18",
+        "segundos": 198,
+        "titulo": "Camino a la segunda planta",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:18."
+      },
+      {
+        "tiempo": "03:47",
+        "segundos": 227,
+        "titulo": "La puerta cortafuegos",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:47."
+      },
+      {
+        "tiempo": "04:08",
+        "segundos": 248,
+        "titulo": "Dos hombres ante la 208",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:08."
+      },
+      {
+        "tiempo": "04:39",
+        "segundos": 279,
+        "titulo": "Una reserva duplicada",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:39."
+      },
+      {
+        "tiempo": "05:11",
+        "segundos": 311,
+        "titulo": "David en medio del choque",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:11."
+      },
+      {
+        "tiempo": "05:47",
+        "segundos": 347,
+        "titulo": "El empujón",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:47."
+      },
+      {
+        "tiempo": "06:13",
+        "segundos": 373,
+        "titulo": "El cristal de la puerta cortafuegos",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:13."
+      },
+      {
+        "tiempo": "06:45",
+        "segundos": 405,
+        "titulo": "La caída sobre el vidrio",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:45."
+      },
+      {
+        "tiempo": "07:19",
+        "segundos": 439,
+        "titulo": "Sangre en la moqueta y huida",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:19."
+      },
+      {
+        "tiempo": "07:55",
+        "segundos": 475,
+        "titulo": "Urgencias y regreso al hotel",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:55."
+      },
+      {
+        "tiempo": "08:18",
+        "segundos": 498,
+        "titulo": "Auditoría y nuevas normas",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 08:18."
+      },
+      {
+        "tiempo": "09:03",
+        "segundos": 543,
+        "titulo": "Dos días después en dirección",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:03."
+      },
+      {
+        "tiempo": "09:25",
+        "segundos": 565,
+        "titulo": "Algo no cuadra en el parte",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:25."
+      },
+      {
+        "tiempo": "09:55",
+        "segundos": 595,
+        "titulo": "La grabación de la una y cincuenta y ocho",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:55."
+      },
+      {
+        "tiempo": "10:23",
+        "segundos": 623,
+        "titulo": "La confesión de Julián",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:23."
+      },
+      {
+        "tiempo": "10:54",
+        "segundos": 654,
+        "titulo": "La mecha que empezó el incendio",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:54."
+      }
+    ],
+    "escenas_ilustraciones": [
+      {
+        "src": "assets/images/escenas/0064-003-marcos-chaqueton-mostrador.webp",
+        "caption": "Ilustración de escena: Marcos chaqueton mostrador",
+        "alt": "Escena oficial de El huésped de la habitación 208 — Marcos chaqueton mostrador"
+      },
+      {
+        "src": "assets/images/escenas/0064-020-david-mira-calle-desierta.webp",
+        "caption": "Ilustración de escena: David mira calle desierta",
+        "alt": "Escena oficial de El huésped de la habitación 208 — David mira calle desierta"
+      },
+      {
+        "src": "assets/images/escenas/0064-037-david-pide-bajar-voz.webp",
+        "caption": "Ilustración de escena: David pide bajar voz",
+        "alt": "Escena oficial de El huésped de la habitación 208 — David pide bajar voz"
+      },
+      {
+        "src": "assets/images/escenas/0064-054-auditoria-quiosco-entrada-automatica.webp",
+        "caption": "Ilustración de escena: Auditoria quiosco entrada automatica",
+        "alt": "Escena oficial de El huésped de la habitación 208 — Auditoria quiosco entrada automatica"
+      },
+      {
+        "src": "assets/images/escenas/0064-070-recepcion-vacia-telefono-silencio.webp",
+        "caption": "Ilustración de escena: Recepcion vacia telefono silencio",
+        "alt": "Escena oficial de El huésped de la habitación 208 — Recepcion vacia telefono silencio"
+      }
+    ],
+    "relato_raw": "El timbre metálico del ascensor rompió la quietud del vestíbulo a las dos y tres minutos de la madrugada. David Molina levantó la vista del cuaderno de auditoría nocturna justo cuando las puertas de acero se abrían y un hombre salía a zancadas rápidas hacia el mostrador de mármol oscuro.\n\nLlevaba un chaquetón negro echado de cualquier manera sobre una camiseta gris arrugada y tenía la respiración corta y el ceño hundido.\n\n—¿Me puede explicar qué clase de hotel es este? —soltó Marcos Delgado apoyando las dos palmas con fuerza sobre el mostrador—. Acabo de despertarme porque alguien estaba metiendo una tarjeta y empujando el picaporte de la doscientos ocho. Si no llega a estar echado el pestillo interior, se me mete hasta la cama.\n\nDavid se incorporó despacio detrás de la pantalla, manteniendo la voz baja para no alterar el silencio del vestíbulo. Llevaba año y medio cubriendo solo las noches del Hotel Mirador Urbano y sabía que levantar el tono frente a un cliente asustado solo avivaba el incendio.\n\n—Lo lamento muchísimo, señor Delgado —respondió David tecleando el número de habitación en el terminal de gestión—. Permítame comprobar ahora mismo el registro electrónico de la cerradura. Pudo ser otro cliente despistado que se equivocó de planta.\n\nEl historial de accesos tardó tres segundos en cargarse. Al leer la última línea marcada a la una y cincuenta y nueve, David sintió un pellizco frío en la boca del estómago.\n\nEn la columna de credencial no figuraba ninguna tarjeta de huésped. Aparecía una lectura denegada por seguro interior ejecutada con la tarjeta maestra número cuatro.\n\nDavid frunció el ceño y volvió a pulsar actualizar por si era un error de caché del programa, pero la línea permaneció intacta en azul oscuro.\n\n—¿Qué pasa? ¿Por qué pone esa cara? —exigió Marcos inclinándose sobre el borde del mostrador—. Sube conmigo ahora mismo a la segunda planta y comprobamos quién anda por el pasillo. Como no me dé una explicación en cinco minutos, llamo a la policía y les pongo una denuncia que se van a acordar.\n\n* * *\n\n—Un segundo, señor Delgado, voy a avisar al responsable de guardia antes de dejar la recepción sola —dijo David descolgando el teléfono interno con pulso firme.\n\nMarcó el móvil de guardia de la dirección de turno. Seis tonos largos resonaron en el auricular antes de saltar el buzón de voz automático. David colgó y probó el número de mantenimiento nocturno, que tampoco respondió. En el edificio de noventa habitaciones no había vigilante jurado ni botones; solo estaba él detrás del mostrador y el silencio de las seis plantas.\n\nMarcos dio un golpe seco con los nudillos sobre el mármol.\n\n—¿Me está haciendo perder el tiempo mientras el que intentó entrar se pasea por mi planta? —espetó el huésped—. O sube conmigo ya o marco el cero noventa y uno aquí mismo.\n\nDavid miró hacia la entrada acristalada de la calle desierta y tragó saliva. Sabía que dejar el mostrador descubierto iba contra la rutina habitual, pero también conocía la bronca segura del día siguiente si una patrulla policial aparecía en la puerta por una queja sin atender.\n\nCogió el manojo de llaves físicas de emergencia, echó el pestillo a la caja y rodeó el mostrador.\n\n—Acompáñeme, señor Delgado —dijo David señalando el ascensor—. Subo con usted a revisar la puerta y el pasillo ahora mismo.\n\nDurante el trayecto hasta la segunda planta ninguno de los dos habló. La luz blanca del ascensor resaltaba las ojeras de David y la mandíbula apretada de Marcos, que movía el pie derecho sin parar contra el suelo de goma.\n\n* * *\n\nEl corredor de la segunda planta tenía una moqueta burdeos apagada y apliques cálidos cada cuatro puertas. Justo antes del tramo de la doscientos ocho había una puerta cortafuegos abatible de madera oscura con un rectángulo alto de cristal armado en el centro.\n\nDavid empujó la hoja acristalada y se detuvo en seco al doblar el recodo.\n\nDelante de la habitación doscientos ocho había un hombre alto de abrigo gris marengo, con una maleta de cabina negra a sus pies y una tarjeta blanca de plástico en la mano. Acababa de pasar la banda magnética por el lector de la puerta, que parpadeaba en rojo con dos pitidos breves.\n\n—¡Ese es! —rugió Marcos señalándolo con el dedo—. ¡Qué coño haces intentando abrir mi habitación a las dos de la mañana!\n\nHéctor Prieto se giró de golpe con el rostro desencajado por el cansancio y la sorpresa.\n\n—¿Su habitación? —replicó Héctor alzando el teléfono móvil encendido frente a la cara de Marcos—. Llevo cuatro horas tirado en un aeropuerto, acabo de hacer el registro en la máquina de entrada automática y aquí pone bien claro habitación doscientos ocho. No me señale con el dedo.\n\n—¡Yo llevo durmiendo ahí dentro desde las nueve de la noche y tengo mi ropa y mi portátil sobre la mesa! —gritó Marcos avanzando dos zancadas hacia él—. ¡Hace cinco minutos ya intentaste abrirme la puerta y ahora vienes haciéndote el listo!\n\n—¡Yo acabo de bajar del taxi hace tres minutos, idiota! —estalló Héctor soltando el asa de la maleta para encararse con él.\n\nDavid se interpuso rápido en el estrecho espacio entre los dos hombres con las manos abiertas a la altura del pecho, procurando mantener una distancia prudente sin tocar a ninguno.\n\n—Caballeros, por favor, bajen la voz que hay familias durmiendo —pidió David con firmeza—. Claramente ha habido un error del sistema de asignación automática con la terminal de recepción. Si bajamos juntos dos minutos les doy una habitación superior libre y arreglamos esto ahora mismo.\n\n* * *\n\nNadie escuchó una sola palabra. Dos puertas del pasillo se entreabrieron unos centímetros con caras asustadas asomando tras la cadena.\n\nMarcos dio un paso adelante intentando apartar a David para quitarle el móvil a Héctor y comprobar la pantalla.\n\n—¡Quítate de en medio, chaval, que este tío me está vacilando! —soltó Marcos descargando un empujón seco con ambas manos contra el hombro y el pecho de David.\n\nEl empujón desplazó a David medio metro hacia atrás contra la hoja de la puerta cortafuegos. Al ver que Marcos se le echaba encima, Héctor soltó un manotazo violento hacia un lado para quitárselo de delante y estrelló el puño y el codo con toda su fuerza contra el cristal armado de la puerta.\n\nUn estallido seco retumbó en el pasillo. Aunque la malla metálica retuvo la mitad superior del vidrio, la esquina inferior reventó en una lluvia de triángulos gruesos y afilados que cayeron sobre la moqueta burdeos justo detrás de los talones de David.\n\nAtrapado entre los dos hombres que seguían forcejeando por el abrigo, David intentó dar un paso atrás para no recibir un golpe en la cara. Su zapato de suela lisa pisó un trozo grande de cristal, resbaló de golpe y cayó de espaldas contra el suelo.\n\nPor puro reflejo echó la mano derecha hacia atrás para frenar el golpe.\n\nUn ardor agudo y profundo le atravesó la palma entera al apoyarse de lleno sobre dos fragmentos afilados. Al levantar la mano ante el pecho vio la camisa blanca manchada al instante y un hilo rojo oscuro goteando sin pausa sobre la moqueta.\n\nEl olor metálico y la vista de la sangre enfriaron la pelea en un segundo. Marcos se quedó petrificado con las manos abiertas en el aire, respirando con fuerza.\n\n—Mierda... —murmuró Marcos retrocediendo un paso—. Yo no quería tirarte al suelo, perdona.\n\nHéctor miró la mano sangrante de David, luego el cristal roto de la puerta cortafuegos y el rostro asomado de una vecina al fondo del pasillo. Sin decir una sola palabra, agarró el asa de su maleta negra, empujó la puerta de las escaleras de emergencia y bajó corriendo antes de que nadie pudiera detenerlo.\n\n* * *\n\nEran las tres y cuarto cuando la enfermera de urgencias terminó de cerrar el corte de la palma derecha con siete puntos de sutura y una venda blanca gruesa que inmovilizaba el pulgar y la muñeca.\n\nAl regresar al hotel de madrugada en taxi para entregar el parte médico y recoger su abrigo, David encontró ya en recepción a la directora del establecimiento y a un técnico informático revisando los servidores locales.\n\nLa auditoría interna tardó menos de una mañana en desmontar el origen del choque. El sistema de entrada automática del vestíbulo no se había sincronizado con la asignación manual que la recepcionista de tarde había hecho para Marcos Delgado, duplicando la habitación doscientos ocho a dos clientes distintos y dejando sin actualizar los permisos de la cerradura.\n\nDurante los dos días siguientes, con David de baja médica en casa, el hotel cambió las reglas del turno nocturno. Quedó prohibido por escrito que un recepcionista subiera solo a mediar en una disputa en plantas; se sustituyó el viejo enlace de tarjetas por una plataforma centralizada sin duplicados y se instaló bajo el mostrador un pulsador silencioso conectado directamente con la patrulla de seguridad externa.\n\n* * *\n\nA los dos días del incidente, David acudió por la mañana al despacho interior de dirección con la mano derecha vendada para firmar el informe de prevención y aportar su declaración a la denuncia por los daños en la puerta cortafuegos.\n\nLa directora tenía abierta en el monitor grande la grabación de las cámaras de seguridad de la segunda planta para copiar el fragmento de la pelea en una memoria externa.\n\n—Hemos localizado el momento exacto en que llega el señor Prieto con la maleta a las dos y uno —dijo la directora moviendo la barra de tiempo—. Pero hay algo que no cuadra con tu parte de cerraduras.\n\nDavid acercó la silla con el brazo vendado apoyado en el regazo.\n\n—¿El qué? —preguntó.\n\n—Tú anotaste un intento con tarjeta maestra a la una y cincuenta y nueve —señaló ella retrocediendo la grabación cinco minutos antes de la discusión—. Mira la pantalla.\n\nEn la imagen en blanco y negro del corredor vacío apareció una silueta conocida saliendo de las escaleras de servicio a la una y cincuenta y ocho. Llevaba ropa de calle: una cazadora vaquera y una mochila colgada de un hombro.\n\nCaminó despacio hasta la doscientos ocho, sacó del bolsillo una tarjeta maestra azul de personal, la pasó por el lector y probó el picaporte dos veces antes de dar media vuelta deprisa al comprobar que el pestillo interior estaba echado.\n\nDavid se quedó mudo mirando el monitor. Reconoció al instante a Julián, el operario de mantenimiento del turno de tarde que había terminado su jornada a las nueve de la noche.\n\n—Me acaba de confesar por teléfono que había entrado por la tarde a reparar un grifo en esa habitación —explicó la directora en voz baja, deteniendo la imagen—. Se dejó olvidado el reloj en el lavabo, se había llevado la tarjeta maestra número cuatro a casa sin entregarla en recepción y volvió de madrugada a recuperarlo pensando que la habitación seguía vacía.\n\nDavid observó la imagen congelada de aquel hombre probando el picaporte en mitad de la noche mientras la cerradura marcaba rojo. Ninguno de los dos huéspedes había empezado realmente el incendio; la mecha había ardido cinco minutos antes por una tarjeta maestra que jamás debió salir del mostrador y un hotel entero confiado a un solo trabajador detrás de un teléfono que nadie contestaba.",
+    "relato_html": "<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El timbre metálico del ascensor rompió la quietud del vestíbulo a las dos y tres minutos de la madrugada. David Molina levantó la vista del cuaderno de auditoría nocturna justo cuando las puertas de acero se abrían y un hombre salía a zancadas rápidas hacia el mostrador de mármol oscuro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Llevaba un chaquetón negro echado de cualquier manera sobre una camiseta gris arrugada y tenía la respiración corta y el ceño hundido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Me puede explicar qué clase de hotel es este? —soltó Marcos Delgado apoyando las dos palmas con fuerza sobre el mostrador—. Acabo de despertarme porque alguien estaba metiendo una tarjeta y empujando el picaporte de la doscientos ocho. Si no llega a estar echado el pestillo interior, se me mete hasta la cama.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David se incorporó despacio detrás de la pantalla, manteniendo la voz baja para no alterar el silencio del vestíbulo. Llevaba año y medio cubriendo solo las noches del Hotel Mirador Urbano y sabía que levantar el tono frente a un cliente asustado solo avivaba el incendio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Lo lamento muchísimo, señor Delgado —respondió David tecleando el número de habitación en el terminal de gestión—. Permítame comprobar ahora mismo el registro electrónico de la cerradura. Pudo ser otro cliente despistado que se equivocó de planta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El historial de accesos tardó tres segundos en cargarse. Al leer la última línea marcada a la una y cincuenta y nueve, David sintió un pellizco frío en la boca del estómago.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En la columna de credencial no figuraba ninguna tarjeta de huésped. Aparecía una lectura denegada por seguro interior ejecutada con la tarjeta maestra número cuatro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David frunció el ceño y volvió a pulsar actualizar por si era un error de caché del programa, pero la línea permaneció intacta en azul oscuro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Qué pasa? ¿Por qué pone esa cara? —exigió Marcos inclinándose sobre el borde del mostrador—. Sube conmigo ahora mismo a la segunda planta y comprobamos quién anda por el pasillo. Como no me dé una explicación en cinco minutos, llamo a la policía y les pongo una denuncia que se van a acordar.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0064-003-marcos-chaqueton-mostrador.webp\" alt=\"Escena oficial de El huésped de la habitación 208 — Marcos chaqueton mostrador\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Marcos chaqueton mostrador</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Un segundo, señor Delgado, voy a avisar al responsable de guardia antes de dejar la recepción sola —dijo David descolgando el teléfono interno con pulso firme.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Marcó el móvil de guardia de la dirección de turno. Seis tonos largos resonaron en el auricular antes de saltar el buzón de voz automático. David colgó y probó el número de mantenimiento nocturno, que tampoco respondió. En el edificio de noventa habitaciones no había vigilante jurado ni botones; solo estaba él detrás del mostrador y el silencio de las seis plantas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Marcos dio un golpe seco con los nudillos sobre el mármol.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Me está haciendo perder el tiempo mientras el que intentó entrar se pasea por mi planta? —espetó el huésped—. O sube conmigo ya o marco el cero noventa y uno aquí mismo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David miró hacia la entrada acristalada de la calle desierta y tragó saliva. Sabía que dejar el mostrador descubierto iba contra la rutina habitual, pero también conocía la bronca segura del día siguiente si una patrulla policial aparecía en la puerta por una queja sin atender.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Cogió el manojo de llaves físicas de emergencia, echó el pestillo a la caja y rodeó el mostrador.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Acompáñeme, señor Delgado —dijo David señalando el ascensor—. Subo con usted a revisar la puerta y el pasillo ahora mismo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Durante el trayecto hasta la segunda planta ninguno de los dos habló. La luz blanca del ascensor resaltaba las ojeras de David y la mandíbula apretada de Marcos, que movía el pie derecho sin parar contra el suelo de goma.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0064-020-david-mira-calle-desierta.webp\" alt=\"Escena oficial de El huésped de la habitación 208 — David mira calle desierta\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: David mira calle desierta</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El corredor de la segunda planta tenía una moqueta burdeos apagada y apliques cálidos cada cuatro puertas. Justo antes del tramo de la doscientos ocho había una puerta cortafuegos abatible de madera oscura con un rectángulo alto de cristal armado en el centro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David empujó la hoja acristalada y se detuvo en seco al doblar el recodo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Delante de la habitación doscientos ocho había un hombre alto de abrigo gris marengo, con una maleta de cabina negra a sus pies y una tarjeta blanca de plástico en la mano. Acababa de pasar la banda magnética por el lector de la puerta, que parpadeaba en rojo con dos pitidos breves.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Ese es! —rugió Marcos señalándolo con el dedo—. ¡Qué coño haces intentando abrir mi habitación a las dos de la mañana!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Héctor Prieto se giró de golpe con el rostro desencajado por el cansancio y la sorpresa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Su habitación? —replicó Héctor alzando el teléfono móvil encendido frente a la cara de Marcos—. Llevo cuatro horas tirado en un aeropuerto, acabo de hacer el registro en la máquina de entrada automática y aquí pone bien claro habitación doscientos ocho. No me señale con el dedo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Yo llevo durmiendo ahí dentro desde las nueve de la noche y tengo mi ropa y mi portátil sobre la mesa! —gritó Marcos avanzando dos zancadas hacia él—. ¡Hace cinco minutos ya intentaste abrirme la puerta y ahora vienes haciéndote el listo!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Yo acabo de bajar del taxi hace tres minutos, idiota! —estalló Héctor soltando el asa de la maleta para encararse con él.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0064-037-david-pide-bajar-voz.webp\" alt=\"Escena oficial de El huésped de la habitación 208 — David pide bajar voz\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: David pide bajar voz</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David se interpuso rápido en el estrecho espacio entre los dos hombres con las manos abiertas a la altura del pecho, procurando mantener una distancia prudente sin tocar a ninguno.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Caballeros, por favor, bajen la voz que hay familias durmiendo —pidió David con firmeza—. Claramente ha habido un error del sistema de asignación automática con la terminal de recepción. Si bajamos juntos dos minutos les doy una habitación superior libre y arreglamos esto ahora mismo.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Nadie escuchó una sola palabra. Dos puertas del pasillo se entreabrieron unos centímetros con caras asustadas asomando tras la cadena.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Marcos dio un paso adelante intentando apartar a David para quitarle el móvil a Héctor y comprobar la pantalla.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Quítate de en medio, chaval, que este tío me está vacilando! —soltó Marcos descargando un empujón seco con ambas manos contra el hombro y el pecho de David.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El empujón desplazó a David medio metro hacia atrás contra la hoja de la puerta cortafuegos. Al ver que Marcos se le echaba encima, Héctor soltó un manotazo violento hacia un lado para quitárselo de delante y estrelló el puño y el codo con toda su fuerza contra el cristal armado de la puerta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Un estallido seco retumbó en el pasillo. Aunque la malla metálica retuvo la mitad superior del vidrio, la esquina inferior reventó en una lluvia de triángulos gruesos y afilados que cayeron sobre la moqueta burdeos justo detrás de los talones de David.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Atrapado entre los dos hombres que seguían forcejeando por el abrigo, David intentó dar un paso atrás para no recibir un golpe en la cara. Su zapato de suela lisa pisó un trozo grande de cristal, resbaló de golpe y cayó de espaldas contra el suelo.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0064-054-auditoria-quiosco-entrada-automatica.webp\" alt=\"Escena oficial de El huésped de la habitación 208 — Auditoria quiosco entrada automatica\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Auditoria quiosco entrada automatica</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Por puro reflejo echó la mano derecha hacia atrás para frenar el golpe.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Un ardor agudo y profundo le atravesó la palma entera al apoyarse de lleno sobre dos fragmentos afilados. Al levantar la mano ante el pecho vio la camisa blanca manchada al instante y un hilo rojo oscuro goteando sin pausa sobre la moqueta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El olor metálico y la vista de la sangre enfriaron la pelea en un segundo. Marcos se quedó petrificado con las manos abiertas en el aire, respirando con fuerza.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Mierda... —murmuró Marcos retrocediendo un paso—. Yo no quería tirarte al suelo, perdona.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Héctor miró la mano sangrante de David, luego el cristal roto de la puerta cortafuegos y el rostro asomado de una vecina al fondo del pasillo. Sin decir una sola palabra, agarró el asa de su maleta negra, empujó la puerta de las escaleras de emergencia y bajó corriendo antes de que nadie pudiera detenerlo.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Eran las tres y cuarto cuando la enfermera de urgencias terminó de cerrar el corte de la palma derecha con siete puntos de sutura y una venda blanca gruesa que inmovilizaba el pulgar y la muñeca.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al regresar al hotel de madrugada en taxi para entregar el parte médico y recoger su abrigo, David encontró ya en recepción a la directora del establecimiento y a un técnico informático revisando los servidores locales.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La auditoría interna tardó menos de una mañana en desmontar el origen del choque. El sistema de entrada automática del vestíbulo no se había sincronizado con la asignación manual que la recepcionista de tarde había hecho para Marcos Delgado, duplicando la habitación doscientos ocho a dos clientes distintos y dejando sin actualizar los permisos de la cerradura.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0064-070-recepcion-vacia-telefono-silencio.webp\" alt=\"Escena oficial de El huésped de la habitación 208 — Recepcion vacia telefono silencio\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Recepcion vacia telefono silencio</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Durante los dos días siguientes, con David de baja médica en casa, el hotel cambió las reglas del turno nocturno. Quedó prohibido por escrito que un recepcionista subiera solo a mediar en una disputa en plantas; se sustituyó el viejo enlace de tarjetas por una plataforma centralizada sin duplicados y se instaló bajo el mostrador un pulsador silencioso conectado directamente con la patrulla de seguridad externa.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A los dos días del incidente, David acudió por la mañana al despacho interior de dirección con la mano derecha vendada para firmar el informe de prevención y aportar su declaración a la denuncia por los daños en la puerta cortafuegos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La directora tenía abierta en el monitor grande la grabación de las cámaras de seguridad de la segunda planta para copiar el fragmento de la pelea en una memoria externa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Hemos localizado el momento exacto en que llega el señor Prieto con la maleta a las dos y uno —dijo la directora moviendo la barra de tiempo—. Pero hay algo que no cuadra con tu parte de cerraduras.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David acercó la silla con el brazo vendado apoyado en el regazo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿El qué? —preguntó.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Tú anotaste un intento con tarjeta maestra a la una y cincuenta y nueve —señaló ella retrocediendo la grabación cinco minutos antes de la discusión—. Mira la pantalla.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En la imagen en blanco y negro del corredor vacío apareció una silueta conocida saliendo de las escaleras de servicio a la una y cincuenta y ocho. Llevaba ropa de calle: una cazadora vaquera y una mochila colgada de un hombro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Caminó despacio hasta la doscientos ocho, sacó del bolsillo una tarjeta maestra azul de personal, la pasó por el lector y probó el picaporte dos veces antes de dar media vuelta deprisa al comprobar que el pestillo interior estaba echado.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David se quedó mudo mirando el monitor. Reconoció al instante a Julián, el operario de mantenimiento del turno de tarde que había terminado su jornada a las nueve de la noche.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Me acaba de confesar por teléfono que había entrado por la tarde a reparar un grifo en esa habitación —explicó la directora en voz baja, deteniendo la imagen—. Se dejó olvidado el reloj en el lavabo, se había llevado la tarjeta maestra número cuatro a casa sin entregarla en recepción y volvió de madrugada a recuperarlo pensando que la habitación seguía vacía.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">David observó la imagen congelada de aquel hombre probando el picaporte en mitad de la noche mientras la cerradura marcaba rojo. Ninguno de los dos huéspedes había empezado realmente el incendio; la mecha había ardido cinco minutos antes por una tarjeta maestra que jamás debió salir del mostrador y un hotel entero confiado a un solo trabajador detrás de un teléfono que nadie contestaba.</p>",
+    "locucion": {
+      "es_ES": {
+        "voz": "Álvaro (es-ES-AlvaroNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz máster y vídeo"
+      },
+      "es_LAT": {
+        "voz": "Alonso (es-US-AlonsoNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz neutra latinoamericana"
+      },
+      "en_US": {
+        "voz": "Christopher (en-US-ChristopherNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Narración internacional en inglés"
+      },
+      "pt_BR": {
+        "voz": "Antonio (pt-BR-AntonioNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en portugués de Brasil"
+      },
+      "de_DE": {
+        "voz": "Killian (de-DE-KillianNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en alemán de Alemania"
+      }
+    },
+    "estado": "estreno",
+    "publicado": false,
+    "fecha_publicacion": "2026-12-07T20:00:00+01:00",
+    "fecha_publicacion_ts": 1796670000
+  },
+  {
     "id": "0063",
     "slug": "el-ultimo-tren",
     "pagina_url": "relatos/0063-el-ultimo-tren.html",
@@ -146,8 +398,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-30T20:00:00+01:00",
-    "fecha_publicacion_ts": 1796065200
+    "fecha_publicacion": "2026-11-30T20:00:24+01:00",
+    "fecha_publicacion_ts": 1796065224
   },
   {
     "id": "0062",
@@ -296,8 +548,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-29T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795978800
+    "fecha_publicacion": "2026-11-29T20:00:03+01:00",
+    "fecha_publicacion_ts": 1795978803
   },
   {
     "id": "0061",
@@ -446,8 +698,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-28T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795892400
+    "fecha_publicacion": "2026-11-28T20:00:20+01:00",
+    "fecha_publicacion_ts": 1795892420
   },
   {
     "id": "0060",
@@ -596,8 +848,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-27T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795806000
+    "fecha_publicacion": "2026-11-27T20:00:01+01:00",
+    "fecha_publicacion_ts": 1795806001
   },
   {
     "id": "0059",
@@ -746,8 +998,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-26T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795719600
+    "fecha_publicacion": "2026-11-26T20:00:23+01:00",
+    "fecha_publicacion_ts": 1795719623
   },
   {
     "id": "0058",
@@ -895,8 +1147,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-24T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795546800
+    "fecha_publicacion": "2026-11-24T20:00:02+01:00",
+    "fecha_publicacion_ts": 1795546802
   },
   {
     "id": "0057",
@@ -1044,8 +1296,8 @@
     },
     "estado": "publicado",
     "publicado": true,
-    "fecha_publicacion": "2026-11-25T20:00:00+01:00",
-    "fecha_publicacion_ts": 1795633200
+    "fecha_publicacion": "2026-11-25T20:00:03+01:00",
+    "fecha_publicacion_ts": 1795633203
   },
   {
     "id": "0056",

@@ -11,8 +11,8 @@
     "tradicion_nombre": "Mitología Azande de África Central",
     "grupo": "dioses",
     "grupo_nombre": "Dioses y Espíritus",
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "palabras": 827,
     "duracion_video": "05:32",
     "duracion_audio": "05:32",
@@ -86,7 +86,9 @@
         "titulo": "V. La Sombra de Ocho Patas en la Memoria Oral",
         "resumen": "Su parentesco con Anansi y Azapane y su huella viva en África central."
       }
-    ]
+    ],
+    "fecha_publicacion": "2026-12-07T14:06:07+01:00",
+    "fecha_publicacion_ts": 1796648767
   },
   {
     "id": "M0024",
@@ -100,8 +102,8 @@
     "tradicion_nombre": "Mitología Banen y Nyokon de Camerún",
     "grupo": "dioses",
     "grupo_nombre": "Dioses y Espíritus",
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "palabras": 844,
     "duracion_video": "05:39",
     "duracion_audio": "05:39",
@@ -175,7 +177,9 @@
         "titulo": "V. La Lengua Viva como Santuario Eterno",
         "resumen": "Mientras se hable nyokon bajo las estrellas de Camerún, el nombre de Nyo'o permanecerá vivo."
       }
-    ]
+    ],
+    "fecha_publicacion": "2026-12-05T12:34:28+01:00",
+    "fecha_publicacion_ts": 1796470468
   },
   {
     "id": "M0023",

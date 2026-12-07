@@ -175,6 +175,7 @@ La identidad visual toma de referencia los tonos extraídos directamente del log
 
 ## 9. BUENAS PRÁCTICAS DE GIT Y CONTROL DE VERSIONES
 
+* **Commit y despliegue obligatorio tras cada cambio:** Después de cualquier modificación, sincronización o compilación (`npm run build`) en la web, es obligatorio realizar un `git commit` semántico con los cambios y subirlo siempre a la rama principal remota (`git push origin main`) para que quede publicado de inmediato.
 * Commits atómicos, semánticos y descriptivos en español o inglés (`feat:`, `fix:`, `style:`, `docs:`, `refactor:`).
 * No commitear `node_modules/`, archivos temporales de sistema (`.DS_Store`) ni registros de compilación.
 * Mantener la compilación de `assets/css/tailwind.css` actualizada y sincronizada con cualquier cambio en `src/input.css` o plantillas HTML antes de cada entrega o commit.
