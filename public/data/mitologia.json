@@ -1,5 +1,94 @@
 [
   {
+    "id": "M0025",
+    "slug": "tule",
+    "nombre": "Tule",
+    "epiteto": "La Araña Embaucadora y Maestro del Doble Sentido",
+    "titulo_completo": "Tule: La Araña Embaucadora y Maestro del Doble Sentido ⚡ Dioses y Espíritus (Mitología Azande)",
+    "region": "africa",
+    "region_nombre": "África",
+    "tradicion": "azande-camerun",
+    "tradicion_nombre": "Mitología Azande de África Central",
+    "grupo": "dioses",
+    "grupo_nombre": "Dioses y Espíritus",
+    "estado": "estreno",
+    "publicado": false,
+    "palabras": 827,
+    "duracion_video": "05:32",
+    "duracion_audio": "05:32",
+    "duracion_short": "00:48",
+    "sinopsis": "En las noches cálidas de África central, alrededor de las hogueras del pueblo azande, ninguna risa suena tan fuerte como la que despierta Tule (Ture, araña). Astuto, glotón e incorregible embaucador, su arma invencible es el sanza: el arte afilado del doble sentido con el que burla a poderosos, roba fruta prohibida y siempre sobrevive.",
+    "youtube_id": "XcHEmksvybk",
+    "youtube_short_id": "6my0l-zgv30",
+    "youtube_watch_url": "https://www.youtube.com/watch?v=XcHEmksvybk",
+    "youtube_short_url": "https://www.youtube.com/shorts/6my0l-zgv30",
+    "portada": "assets/images/portadas/M0025-tule.webp",
+    "pagina_url": "mitologia/M0025-tule.html",
+    "personajes": [
+      {
+        "nombre": "Tule (Ture, La Araña Azande)",
+        "rol": "Espíritu Trickster y Embaucador de la Tradición Oral Azande",
+        "rasgos": "Hombre africano ágil de treinta y dos años, piel de ébano, cabello muy corto y rizado, mirada chispeante y sonrisa ladina, túnica ligera de corteza ocre con dos calabazas secas en la cadera, arco pequeño a la espalda y sombra de araña gigante de ocho patas.",
+        "avatar_cabeza": "assets/images/avatars/personaje-01-tule-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/personaje-01-tule-cuerpo.webp"
+      }
+    ],
+    "escenas_clave": [
+      {
+        "archivo": "assets/images/escenas/M0025-002-tule-arana-embaucadora-azande.webp",
+        "pie": "Tule con su sonrisa ladina junto al fuego mientras su sombra arácnida se recorta en el tronco."
+      },
+      {
+        "archivo": "assets/images/escenas/M0025-007-tule-sobre-termitero-panal-miel.webp",
+        "pie": "El embaucador sentado sobre el termitero rojo partiendo un panal de miel silvestre robada."
+      },
+      {
+        "archivo": "assets/images/escenas/M0025-010-arte-del-sanza-doble-sentido.webp",
+        "pie": "Tule desplegando el sanza, el arte azande del doble sentido."
+      },
+      {
+        "archivo": "assets/images/escenas/M0025-022-arbol-cargado-fruta-custodiado.webp",
+        "pie": "El árbol cargado de fruta prohibida custodiado en el cuento de Tule y el gran diente."
+      },
+      {
+        "archivo": "assets/images/escenas/M0025-031-sombra-ocho-patas-danzando-final.webp",
+        "pie": "La sombra de ocho patas de Tule danzando junto al fuego en la memoria oral azande."
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "I. Tule, La Araña de las Hogueras Azande",
+        "resumen": "El espíritu narrativo sin templos cuyo nombre despierta la risa alrededor del fuego."
+      },
+      {
+        "tiempo": "01:26",
+        "segundos": 86,
+        "titulo": "II. La Faz Luminosa: El Arte del Sanza",
+        "resumen": "El lenguaje del doble sentido con que desenmascara a jefes avaros y poderosos."
+      },
+      {
+        "tiempo": "02:38",
+        "segundos": 158,
+        "titulo": "III. La Faz Oscura: Glotonería y Desvergüenza",
+        "resumen": "Los robos, engaños a amigos y trampas en las que cae por su codicia."
+      },
+      {
+        "tiempo": "03:43",
+        "segundos": 223,
+        "titulo": "IV. El Mito Cumbre: Tule y el Gran Diente",
+        "resumen": "El robo de fruta prohibida y la frenética fuga por la espesura entre ramas y sombras."
+      },
+      {
+        "tiempo": "05:01",
+        "segundos": 301,
+        "titulo": "V. La Sombra de Ocho Patas en la Memoria Oral",
+        "resumen": "Su parentesco con Anansi y Azapane y su huella viva en África central."
+      }
+    ]
+  },
+  {
     "id": "M0024",
     "slug": "nyoo",
     "nombre": "Nyo'o",

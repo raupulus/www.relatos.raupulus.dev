@@ -144,8 +144,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-30T20:00:00+01:00",
     "fecha_publicacion_ts": 1796065200
   },
@@ -294,8 +294,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-29T20:00:00+01:00",
     "fecha_publicacion_ts": 1795978800
   },
@@ -444,8 +444,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-28T20:00:00+01:00",
     "fecha_publicacion_ts": 1795892400
   },
@@ -594,8 +594,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-27T20:00:00+01:00",
     "fecha_publicacion_ts": 1795806000
   },
@@ -744,8 +744,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-26T20:00:00+01:00",
     "fecha_publicacion_ts": 1795719600
   },
@@ -1042,8 +1042,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-11-25T20:00:00+01:00",
     "fecha_publicacion_ts": 1795633200
   },
