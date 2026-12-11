@@ -1,5 +1,94 @@
 [
   {
+    "id": "M0027",
+    "slug": "bunzi",
+    "nombre": "Bunzi",
+    "epiteto": "La Diosa Serpiente de la Lluvia y el Arcoíris de Ngoyo",
+    "titulo_completo": "Bunzi: La Diosa Serpiente de la Lluvia y el Arcoíris de Ngoyo ⚡ Dioses y Espíritus (Mitología Kongo)",
+    "region": "africa",
+    "region_nombre": "África",
+    "tradicion": "bantu-kongo",
+    "tradicion_nombre": "Mitología Bantú y Kongo",
+    "grupo": "dioses",
+    "grupo_nombre": "Dioses y Espíritus",
+    "estado": "estreno",
+    "publicado": false,
+    "palabras": 834,
+    "duracion_video": "05:23",
+    "duracion_audio": "05:23",
+    "duracion_short": "00:47",
+    "sinopsis": "Sobre las colinas costeras y el estuario del río Congo, en el antiguo Reino de Ngoyo, reina Bunzi (invocada también como Mpulu Bunzi o Phulu Bunzi): la gran diosa serpiente de la lluvia, el arcoíris y la fertilidad. Hija de la madre primordial Mboze y jefa ancestral de todos los bisimbi, decide si los campos florecen bajo aguaceros benéficos o se resquebrajan bajo una sequía implacable.",
+    "youtube_id": "WZ0yveN_MUY",
+    "youtube_short_id": "bX86nNqgY1k",
+    "youtube_watch_url": "https://www.youtube.com/watch?v=WZ0yveN_MUY",
+    "youtube_short_url": "https://www.youtube.com/shorts/bX86nNqgY1k",
+    "portada": "assets/images/portadas/M0027-bunzi.webp",
+    "pagina_url": "mitologia/M0027-bunzi.html",
+    "personajes": [
+      {
+        "nombre": "Bunzi (Mpulu Bunzi, Diosa Serpiente de la Lluvia)",
+        "rol": "Diosa Serpiente de la Lluvia, el Arcoíris y Jefa Ancestral de los Bisimbi",
+        "rasgos": "Mujer adulta africana de treinta y dos años con piel oscura reluciente de lluvia, largas trenzas negras adornadas con cauris y cuentas doradas, túnica ceremonial opaca de cuello alto en índigo profundo y verde esmeralda con bordes dorados iridiscentes, acompañada por su colosal serpiente arcoíris de escamas tornasoladas.",
+        "avatar_cabeza": "assets/images/avatars/personaje-01-bunzi-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/personaje-01-bunzi-cuerpo.webp"
+      }
+    ],
+    "escenas_clave": [
+      {
+        "archivo": "assets/images/escenas/M0027-001-bunzi-diosa-serpiente-lluvia-ngoyo.webp",
+        "pie": "Bunzi alzándose sobre el estuario tormentoso del antiguo Reino de Ngoyo bajo un arcoíris resplandeciente."
+      },
+      {
+        "archivo": "assets/images/escenas/M0027-008-serpiente-colosal-y-mujer-coronada-arcoiris.webp",
+        "pie": "La gran diosa coronada por el arcoíris junto a su colosal serpiente de escamas irisadas."
+      },
+      {
+        "archivo": "assets/images/escenas/M0027-016-potencia-tormenta-equilibrio-roto.webp",
+        "pie": "La faz oscura de Bunzi entre nubes negras y relámpagos cuando los mortales rompen el equilibrio sagrado."
+      },
+      {
+        "archivo": "assets/images/escenas/M0027-025-bunzi-organizando-bisimbi-manantiales.webp",
+        "pie": "Bunzi recorriendo los manantiales y selvas para asignar a cada espíritu bisimbi su morada sagrada."
+      },
+      {
+        "archivo": "assets/images/escenas/M0027-030-arcoiris-eterno-soberana-lluvia-vida.webp",
+        "pie": "Bunzi brillando en cada arcoíris tras la tormenta sobre la costa africana como soberana eterna de la lluvia y la vida."
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "I. Bunzi, Diosa Serpiente de la Lluvia y el Arcoíris",
+        "resumen": "El rastro vivo de Mpulu Bunzi sobre el antiguo Reino de Ngoyo, hija de Mboze y soberana de los bisimbi."
+      },
+      {
+        "tiempo": "01:27",
+        "segundos": 87,
+        "titulo": "II. La Faz Luminosa: Abundancia, Fertilidad y Ofrendas",
+        "resumen": "Lluvias oportunas, cosechas generosas, ríos llenos y libaciones en los santuarios woyo y yombe."
+      },
+      {
+        "tiempo": "02:33",
+        "segundos": 153,
+        "titulo": "III. La Faz Oscura: Sequía Implacable y Crecidas Furiosas",
+        "resumen": "El castigo de la gran sequía o las crecidas súbitas cuando los pueblos rompen los pactos sagrados."
+      },
+      {
+        "tiempo": "03:38",
+        "segundos": 218,
+        "titulo": "IV. El Mito Cumbre: El Orden de las Aguas y los Bisimbi",
+        "resumen": "Cómo Bunzi organizó las aguas jóvenes y asignó a cada espíritu bisimbi su manantial y remolino."
+      },
+      {
+        "tiempo": "04:44",
+        "segundos": 284,
+        "titulo": "V. Del Reino de Ngoyo al Atlántico y Mami Wata",
+        "resumen": "El viaje de su memoria en la diáspora hacia América y su diálogo con potencias hermanas como Mami Wata."
+      }
+    ]
+  },
+  {
     "id": "M0026",
     "slug": "bisimbi",
     "nombre": "Bisimbi",

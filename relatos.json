@@ -246,8 +246,8 @@
         "rol": "Locución en alemán de Alemania"
       }
     },
-    "estado": "estreno",
-    "publicado": false,
+    "estado": "publicado",
+    "publicado": true,
     "fecha_publicacion": "2026-12-07T20:00:00+01:00",
     "fecha_publicacion_ts": 1796670000
   },
