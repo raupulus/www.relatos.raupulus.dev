@@ -1,5 +1,94 @@
 [
   {
+    "id": "M0028",
+    "slug": "funza",
+    "nombre": "Funza",
+    "epiteto": "El Primer Nkisi y Espíritu de las Raíces Retorcidas",
+    "titulo_completo": "Funza: El Primer Nkisi y Espíritu de las Raíces Retorcidas ⚡ Dioses y Espíritus (Mitología Kongo)",
+    "region": "africa",
+    "region_nombre": "África",
+    "tradicion": "bantu-kongo",
+    "tradicion_nombre": "Mitología Bantú y Kongo",
+    "grupo": "dioses",
+    "grupo_nombre": "Dioses y Espíritus",
+    "estado": "estreno",
+    "publicado": false,
+    "palabras": 840,
+    "duracion_video": "05:38",
+    "duracion_audio": "05:38",
+    "duracion_short": "00:49",
+    "sinopsis": "En las corrientes ocultas y las selvas húmedas del antiguo Reino de Kongo nació Funza: el espíritu primordial de las aguas y el primer nkisi de la tradición bakongo. Manifestado en una raíz retorcida y ligado para siempre a los gemelos, la dualidad y la curación ritual, su poder dio vida a los célebres minkisi que los especialistas nganga activan para sanar, adivinar y proteger.",
+    "youtube_id": "61xEcjBgRA8",
+    "youtube_short_id": "IRO5qDs6oFs",
+    "youtube_watch_url": "https://www.youtube.com/watch?v=61xEcjBgRA8",
+    "youtube_short_url": "https://www.youtube.com/shorts/IRO5qDs6oFs",
+    "portada": "assets/images/portadas/M0028-funza.webp",
+    "pagina_url": "mitologia/M0028-funza.html",
+    "personajes": [
+      {
+        "nombre": "Funza (El Primer Nkisi, Espíritu de Raíces y Aguas)",
+        "rol": "Espíritu Primordial de las Aguas y Potencia Creadora de los Minkisi",
+        "rasgos": "Entidad arbórea y acuática monumental con dos rostros africanos nobles fundidos en un mismo tronco de madera oscura viviente, ojos luminosos blanco-dorados, cuerpo esculpido en raíces retorcidas y musgo esmeralda, portando el primer recipiente ritual nkisi envuelto en rafia y conchas de cauri.",
+        "avatar_cabeza": "assets/images/avatars/personaje-01-funza-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/personaje-01-funza-cuerpo.webp"
+      }
+    ],
+    "escenas_clave": [
+      {
+        "archivo": "assets/images/escenas/M0028-001-funza-espiritu-aguas-primer-nkisi.webp",
+        "pie": "Funza emergiendo de las aguas oscuras de la selva kongo sosteniendo el primer nkisi luminoso."
+      },
+      {
+        "archivo": "assets/images/escenas/M0028-007-rostro-doble-misterio-lo-distinto.webp",
+        "pie": "El doble rostro sereno de madera viva de Funza, símbolo de la dualidad sagrada y los gemelos."
+      },
+      {
+        "archivo": "assets/images/escenas/M0028-011-nganga-invocando-memoria-funza.webp",
+        "pie": "Un especialista ritual nganga preparando y despertando un nkisi invocando la memoria de Funza."
+      },
+      {
+        "archivo": "assets/images/escenas/M0028-016-faz-oscura-frontera-sagrado-peligroso.webp",
+        "pie": "La faz oscura de Funza recordando lo estrecha que es la frontera entre lo sagrado y lo peligroso."
+      },
+      {
+        "archivo": "assets/images/escenas/M0028-030-enigma-sereno-funza-junto-manantial.webp",
+        "pie": "El enigma sereno de Funza junto al manantial, el primer espíritu que enseñó a la materia a guardar lo sagrado."
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "I. Funza, el Espíritu de las Aguas y el Primer Nkisi",
+        "resumen": "La presencia antigua que nació en una raíz retorcida en las selvas del antiguo Reino de Kongo."
+      },
+      {
+        "tiempo": "01:33",
+        "segundos": 93,
+        "titulo": "II. La Faz Luminosa: Minkisi, Nganga y Gemelos",
+        "resumen": "Curación, adivinación, la sociedad Kimpasi y la doble fuerza espiritual de los gemelos."
+      },
+      {
+        "tiempo": "02:49",
+        "segundos": 169,
+        "titulo": "III. La Faz Oscura: La Frontera entre lo Sagrado y lo Peligroso",
+        "resumen": "El respeto estricto ante las anomalías, los ritos debidos y el peligro de abusar de un nkisi."
+      },
+      {
+        "tiempo": "03:54",
+        "segundos": 234,
+        "titulo": "IV. El Mito Fundacional: La Raíz Retorcida del Agua",
+        "resumen": "El hallazgo de la raíz primigenia que enseñó a los nganga a dar vida a los recipientes de poder."
+      },
+      {
+        "tiempo": "05:01",
+        "segundos": 301,
+        "titulo": "V. De la Selva Bakongo a la Diáspora Afroamericana",
+        "resumen": "Cómo la lógica profunda de los minkisi sobrevivió a través del Atlántico y la etnografía."
+      }
+    ]
+  },
+  {
     "id": "M0027",
     "slug": "bunzi",
     "nombre": "Bunzi",
