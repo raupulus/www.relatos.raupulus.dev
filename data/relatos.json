@@ -1,5 +1,790 @@
 [
   {
+    "id": "0067",
+    "slug": "el-ascensor-de-la-planta-menos-uno",
+    "pagina_url": "relatos/0067-el-ascensor-de-la-planta-menos-uno.html",
+    "titulo": "El ascensor de la planta menos uno",
+    "sinopsis": "A las dos de la madrugada, Rubén Navarro acude solo a revisar un ascensor bloqueado en un edificio de oficinas vacío que no tiene sótano. Al entrar en la cabina descubre un botón nuevo marcado con un número imposible: menos uno. Un roce accidental durante la inspección lo arrastra hacia una planta subterránea que no figura en ningún plano, donde la verdadera pesadilla comienza cuando cree haber logrado volver a la superficie.",
+    "categoria": "suspense",
+    "categoria_nombre": "Suspense",
+    "generos": [
+      "Suspense"
+    ],
+    "palabras": 2306,
+    "lectura_min": 10,
+    "duracion_audio": "14:18",
+    "duracion_segundos": 858.8,
+    "youtube_id": "PCdDDFXu5hc",
+    "youtube_url": "https://www.youtube.com/watch?v=PCdDDFXu5hc",
+    "portada": "assets/images/portadas/0067-el-ascensor-de-la-planta-menos-uno.webp",
+    "personajes": [
+      {
+        "id": "0067-p1",
+        "nombre": "Rubén Navarro",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0067-personaje-01-ruben-navarro-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0067-personaje-01-ruben-navarro-cuerpo.webp"
+      },
+      {
+        "id": "0067-p2",
+        "nombre": "Javier Salcedo",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0067-personaje-02-javier-salcedo-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0067-personaje-02-javier-salcedo-cuerpo.webp"
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "Aviso nocturno en la Torre Mirador",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:00."
+      },
+      {
+        "tiempo": "00:36",
+        "segundos": 36,
+        "titulo": "Un edificio sin sótano",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:36."
+      },
+      {
+        "tiempo": "01:07",
+        "segundos": 67,
+        "titulo": "El ascensor número dos abierto",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:07."
+      },
+      {
+        "tiempo": "01:39",
+        "segundos": 99,
+        "titulo": "El botón imposible: menos uno",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:39."
+      },
+      {
+        "tiempo": "02:16",
+        "segundos": 136,
+        "titulo": "Un roce accidental en la botonera",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:16."
+      },
+      {
+        "tiempo": "02:49",
+        "segundos": 169,
+        "titulo": "Las puertas se cierran",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:49."
+      },
+      {
+        "tiempo": "03:25",
+        "segundos": 205,
+        "titulo": "Un descenso que no termina",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:25."
+      },
+      {
+        "tiempo": "04:01",
+        "segundos": 241,
+        "titulo": "Tres minutos bajo tierra",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:01."
+      },
+      {
+        "tiempo": "04:43",
+        "segundos": 283,
+        "titulo": "Una réplica cubierta de polvo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:43."
+      },
+      {
+        "tiempo": "05:18",
+        "segundos": 318,
+        "titulo": "Oficinas frente a pantallas verdes",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:18."
+      },
+      {
+        "tiempo": "05:51",
+        "segundos": 351,
+        "titulo": "Todos llevan su rostro",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:51."
+      },
+      {
+        "tiempo": "06:29",
+        "segundos": 389,
+        "titulo": "Empleado localizado: reincorporación",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:29."
+      },
+      {
+        "tiempo": "07:08",
+        "segundos": 428,
+        "titulo": "El cuarto de archivo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:08."
+      },
+      {
+        "tiempo": "07:38",
+        "segundos": 458,
+        "titulo": "Veinte años de partes nocturnos",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:38."
+      },
+      {
+        "tiempo": "08:15",
+        "segundos": 495,
+        "titulo": "Sustitución completada en superficie",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 08:15."
+      },
+      {
+        "tiempo": "08:50",
+        "segundos": 530,
+        "titulo": "El regreso a la planta baja",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 08:50."
+      },
+      {
+        "tiempo": "09:16",
+        "segundos": 556,
+        "titulo": "El informe de las ocho de la mañana",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:16."
+      },
+      {
+        "tiempo": "09:54",
+        "segundos": 594,
+        "titulo": "Un tono inquietantemente plano",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:54."
+      },
+      {
+        "tiempo": "10:21",
+        "segundos": 621,
+        "titulo": "Sospechas en el despacho",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:21."
+      },
+      {
+        "tiempo": "10:51",
+        "segundos": 651,
+        "titulo": "Las cámaras de las dos y veinte",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:51."
+      },
+      {
+        "tiempo": "11:27",
+        "segundos": 687,
+        "titulo": "Rubén nunca salió de la cabina",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 11:27."
+      },
+      {
+        "tiempo": "12:01",
+        "segundos": 721,
+        "titulo": "Siete días observando a un extraño",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 12:01."
+      },
+      {
+        "tiempo": "12:38",
+        "segundos": 758,
+        "titulo": "El séptimo día en el vestíbulo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 12:38."
+      },
+      {
+        "tiempo": "13:12",
+        "segundos": 792,
+        "titulo": "Inmóvil dentro del ascensor",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:12."
+      },
+      {
+        "tiempo": "13:46",
+        "segundos": 826,
+        "titulo": "El indicador marca menos uno",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:46."
+      }
+    ],
+    "escenas_ilustraciones": [
+      {
+        "src": "assets/images/escenas/0067-001-movil-guardia-mesilla-dos-cinco.webp",
+        "caption": "Ilustración de escena: Movil guardia mesilla dos cinco",
+        "alt": "Escena oficial de El ascensor de la planta menos uno — Movil guardia mesilla dos cinco"
+      },
+      {
+        "src": "assets/images/escenas/0067-022-presion-oidos-zumbido-cables.webp",
+        "caption": "Ilustración de escena: Presion oidos zumbido cables",
+        "alt": "Escena oficial de El ascensor de la planta menos uno — Presion oidos zumbido cables"
+      },
+      {
+        "src": "assets/images/escenas/0067-044-ruben-rodea-mostrador-archivo.webp",
+        "caption": "Ilustración de escena: Ruben rodea mostrador archivo",
+        "alt": "Escena oficial de El ascensor de la planta menos uno — Ruben rodea mostrador archivo"
+      },
+      {
+        "src": "assets/images/escenas/0067-066-cctv-dos-veinte-ruben-entra.webp",
+        "caption": "Ilustración de escena: Cctv dos veinte ruben entra",
+        "alt": "Escena oficial de El ascensor de la planta menos uno — Cctv dos veinte ruben entra"
+      },
+      {
+        "src": "assets/images/escenas/0067-087-vestibulo-vacio-javier-retrocede.webp",
+        "caption": "Ilustración de escena: Vestibulo vacio javier retrocede",
+        "alt": "Escena oficial de El ascensor de la planta menos uno — Vestibulo vacio javier retrocede"
+      }
+    ],
+    "relato_raw": "El teléfono de guardia vibró sobre la mesilla a las dos y cinco de la madrugada con el zumbido seco de las alertas prioritarias. Rubén Navarro se frotó los ojos, apagó el aviso y leyó el mensaje de la central receptora: fallo de enclavamiento en el ascensor número dos de la Torre Mirador, detenido en planta baja con alarma de puerta abierta.\n\nLlamó al servicio técnico de la empresa de elevadores, pero el operador le avisó de que la única unidad de guardia estaba atrapada en una avería al otro lado de la ciudad y tardaría al menos dos horas. Como el edificio de oficinas estaba vacío y el pitido de la cabina acabaría disparando el aviso a la policía local, Rubén se puso el polo gris de mantenimiento, cogió su chaqueta técnica y condujo quince minutos por las avenidas desiertas.\n\nLa Torre Mirador era un bloque moderno de ocho plantas acristaladas levantado sobre una losa maciza de hormigón junto al parque empresarial. No tenía garaje subterráneo ni trasteros bajo rasante; los coches aparcaban en la parcela exterior y las salas de calderas estaban en la azotea.\n\nRubén pasó su tarjeta magnética por el torno del vestíbulo vacío. El aire olía a cera fría de suelo y al ozono leve de los cuadros eléctricos.\n\nFrente al mostrador de recepción desierto, las puertas de acero cepillado del ascensor número dos permanecían abiertas de par en par, iluminando el mármol con una luz blanca y fija. El zumbador ya había callado.\n\nRubén dejó su maletín de herramientas junto al marco, comprobó la fotocélula con la palma de la mano y dio un paso hacia el interior de la cabina.\n\nAl mirar la botonera vertical de acero inoxidable, frunció el ceño.\n\nDel cero al ocho, todos los pulsadores mostraban el desgaste habitual de años de uso. Pero debajo del cero, donde la semana anterior solo había una chapa lisa y continua, habían encajado un botón redondo más pequeño, perfectamente integrado en el metal, con un relieve nítido grabado en el centro: menos uno.\n\n«Qué demonios es esto», murmuró Rubén acercando la linterna al panel. No había marcas de taladro ni tornillos recientes alrededor del aro metálico. Parecía salido de fábrica así.\n\n* * *\n\nRubén sacó la llave triangular del bolsillo y giró el cierre oculto en el borde superior de la botonera para abatir la tapa de servicio y revisar el cableado trasero. Quería comprobar si la empresa de mantenimiento había montado una placa de repuesto de otro edificio sin anular el contacto sobrante.\n\nLa bisagra estaba dura y dio un tirón corto con ambas manos. Al soltarse de golpe, su muñeca izquierda resbaló hacia abajo y rozó el botón pequeño del extremo inferior.\n\nSe oyó un clic limpio, distinto al sonido hueco del resto de pulsadores.\n\nEl borde del botón menos uno se encendió con una luz blanca fría. Al instante, las dos hojas de acero se deslizaron con rapidez y se cerraron con un golpe seco, dejando el maletín de herramientas fuera, sobre el mármol del vestíbulo.\n\nRubén soltó la tapa y pulsó varias veces el botón de abrir puertas y el cero. Ninguno respondió. La cabina dio un pequeño tirón hacia abajo y comenzó a descender.\n\n«Solo va a bajar hasta los amortiguadores del foso», pensó Rubén sujetándose a la barra metálica trasera mientras esperaba el tope a los tres segundos.\n\nPero el tope no llegó.\n\nPasaron diez segundos. Luego treinta. El zumbido grave de los cables se volvió constante y uniforme, y la presión en los oídos le confirmó que no estaba parado: estaba bajando a velocidad plena por un hueco que no podía existir.\n\nEl indicador digital sobre la puerta dejó de mostrar el cero, parpadeó dos veces en blanco y se quedó fijo en menos uno.\n\nRubén golpeó la tecla roja de parada de emergencia y luego el botón del interfono. Por la rejilla solo salió un silencio opaco, sin siquiera el ruido de línea habitual. Pasó un minuto entero. Luego dos. El aire dentro de la cabina se volvió seco, frío y cargado de un olor antiguo a polvo acumulado y plástico caliente.\n\nCuando llevaba casi tres minutos descendiendo —una profundidad que equivalía a decenas de plantas bajo tierra—, el ascensor frenó con suavidad milimétrica.\n\n* * *\n\nLas puertas se abrieron con un chirrido áspero.\n\nRubén no se movió al principio. Delante de él se extendía un vestíbulo que copiaba palmo a palmo la planta baja de la Torre Mirador: el mismo mostrador curvo, las mismas columnas cuadradas y el mismo pasillo central hacia los despachos. Pero todo parecía abandonado desde hacía décadas.\n\nUna capa fina de polvo gris cubría el suelo y el mostrador vacío. Varios paneles del falso techo colgaban torcidos con manchas de humedad seca, y los fluorescentes parpadeaban con un tono mortecino y verdoso. Sin embargo, desde el fondo del pasillo llegaba un sonido constante, mecánico y ordenado: decenas de teclados antiguos tecleando al mismo ritmo.\n\nRubén salió despacio de la cabina sin alejarse demasiado de las puertas abiertas y caminó unos metros hasta la primera mampara acristalada de oficinas.\n\nEl aire allí dentro estaba quieto y frío.\n\nEn largas hileras de mesas metálicas grises había una veintena de personas sentadas frente a monitores gruesos de tubo catódico que proyectaban líneas verdes sobre pantallas negras. Todos vestían camisas arrugadas de tonos apagados y trabajaban sin hablar entre sí, con la espalda encorvada y las manos moviéndose sin pausa sobre los teclados.\n\nAl crujir una arenilla bajo la bota de Rubén, el empleado sentado en la primera mesa junto al cristal detuvo los dedos.\n\nGiró despacio el cuello hacia la mampara.\n\nA Rubén se le vaciaron los pulmones de golpe.\n\nEl hombre que lo miraba al otro lado del vidrio tenía exactamente sus mismos treinta y cuatro años, su misma barba corta oscura, sus mismas ojeras y la pequeña cicatriz horizontal que Rubén se había hecho de niño sobre la ceja derecha.\n\nAntes de que pudiera dar un paso atrás, la persona de la segunda mesa levantó la cabeza. Luego la tercera. Luego cinco más a lo largo de la sala entera.\n\nTodos llevaban su rostro. Algunos parecían más pálidos, otros más cansados, con la mirada fija y ausente de quien lleva años frente a la misma pantalla, pero cada facción era idéntica a la suya.\n\nNinguno se levantó ni habló. Se limitaron a observarlo en silencio desde detrás del cristal polvoriento.\n\n* * *\n\nRubén dio media vuelta y corrió hacia el vestíbulo con el corazón golpeándole las sienes.\n\nA tres pasos del ascensor, las puertas de acero comenzaron a cerrarse solas. Estiró el brazo gritando, pero las hojas encajaron con un golpe metálico justo delante de sus nudillos.\n\nPor encima del dintel, la estrecha pantalla de avisos de la cabina borró el número de planta y encendió un texto lento en letras verdes brillantes:\n\n«Empleado localizado. Procediendo a reincorporación.»\n\nRubén golpeó el botón de llamada con la palma abierta una y otra vez. La luz no se encendía. El vestíbulo entero parecía estrecharse a su alrededor mientras el tecleo rítmico volvía a reanudarse detrás de las mamparas, como si las decenas de rostros idénticos hubieran retomado su tarea en espera de algo.\n\nDesesperado buscando unas escaleras de servicio, rodeó el mostrador cubierto de polvo y empujó la puerta entreabierta del cuarto de archivo que en la planta real guardaba los planos de obra.\n\nDentro, sobre una mesa coja, había un archivador metálico abierto con decenas de carpetas ordenadas por años desde la fecha exacta en que se inauguró la Torre Mirador.\n\nRubén iluminó las etiquetas con su linterna temblorosa. No eran facturas ni contratos de inquilinos. Eran partes de mantenimiento nocturno firmados por electricistas, técnicos de clima, operarios de red y vigilantes de los últimos veinte años.\n\nAbrió al azar tres expedientes antiguos. Cada ficha mostraba el nombre de un técnico desaparecido durante una intervención de madrugada en el ascensor número dos, acompañado siempre por el mismo sello gris en la parte inferior: «Sustitución completada en superficie. Unidad original reincorporada a planta menos uno.»\n\nAl pasar a la última carpeta, todavía sin polvo encima, vio su propio nombre impreso en la pestaña y la fecha de aquella misma noche.\n\nEn ese instante, en el vestíbulo exterior sonó el timbre suave de unas puertas metálicas abriéndose.\n\nRubén soltó la carpeta, salió corriendo del cuarto y vio el ascensor número dos abierto otra vez, vacío, con la luz blanca parpadeando dentro. Se lanzó al interior sin mirar hacia las mamparas, aporreó el botón del cero hasta que las hojas se cerraron y cerró los ojos apretando la espalda contra el acero frío mientras la cabina empezaba a ascender.\n\nCuando las puertas se abrieron por fin en el vestíbulo limpio de la planta baja, su maletín seguía intacto sobre el mármol. Rubén lo agarró sin detenerse, cruzó el torno casi corriendo y salió a la calle helada sin mirar atrás.\n\n* * *\n\nA las ocho en punto de la mañana siguiente, Javier Salcedo, el encargado de instalaciones de la Torre Mirador, levantó la vista de su café cuando llamaron con dos golpes medidos a la puerta de su despacho.\n\nEra Rubén Navarro. Llevaba el polo gris perfectamente planchado, el pelo peinado con pulcritud y una expresión serena, casi impasible.\n\n—Buenos días, Javier —dijo Rubén entrando y dejando un folio impreso sobre la mesa—. Te traigo el parte de la incidencia de anoche en el ascensor dos. He bloqueado el cuadro y dejado el aviso para que quede fuera de servicio hasta que venga la contrata.\n\n—¿Todo bien ahí abajo? —preguntó Javier ojeando el informe—. Me ha llegado la alerta a las dos y pico, pero cuando he querido devolverte la llamada ya no había cobertura.\n\n—Todo resuelto —contestó Rubén con un tono llano, sin un matiz de cansancio ni sobresalto—. Solo un fallo de botonera. Voy a revisar las bombas de presión de la cuarta planta.\n\nSalió del despacho cerrando la puerta con suavidad.\n\nJavier se quedó mirando el informe un momento. Conocía a Rubén desde hacía cinco años: después de una salida a las dos de la madrugada siempre llegaba con ojeras, refunfuñando por el café malo de la máquina y contando con detalle qué relé se había quemado. Aquel hombre que acababa de salir parecía más bien un extraño recitando un guion aprendido.\n\nIntrigado, Javier abrió en su monitor la consola de las cámaras de seguridad del vestíbulo principal y buscó la grabación de las dos de la madrugada.\n\nA las dos y veinte vio entrar a Rubén por el torno con su maletín de herramientas. Lo vio detenerse frente al ascensor número dos, examinar el marco, dejar el maletín fuera y entrar en la cabina. Un minuto después, las puertas se cerraron de golpe.\n\nJavier adelantó la barra de tiempo a velocidad rápida esperando verlo volver a salir.\n\nLas dos y media. Las tres. Las cuatro. Las cinco de la madrugada. El vestíbulo permaneció completamente desierto con el maletín apoyado junto a las puertas cerradas.\n\nNi siquiera a las seis, cuando llegó la empresa de limpieza, volvió a abrirse el ascensor dos. El maletín, misteriosamente, ya no estaba allí al cambiar el plano tras un breve parpadeo de la cámara a las tres y doce, pero Rubén jamás salió de la cabina en toda la grabación.\n\nCon el pulso acelerado, Javier saltó al vídeo de las ocho menos cinco de aquella misma mañana. En la cámara de la entrada exterior, Rubén aparecía caminando tranquilo por la acera desde el aparcamiento, pasaba su tarjeta por el torno y subía hacia los despachos como si nada hubiera ocurrido.\n\n* * *\n\nDurante la semana siguiente, Javier observó a Rubén desde lejos sin encontrar palabras para plantear una sospecha que sonaba absurda. La contrata revisó el ascensor dos el martes, aseguró que la botonera era normal y lo puso de nuevo en marcha.\n\nRubén siguió acudiendo cada mañana a la hora exacta. No se equivocaba en ninguna orden de trabajo, no dejaba una herramienta fuera de su sitio y respondía siempre con frases breves y corteses. Pero nunca hablaba de su familia, nunca reía con los de recepción y, cuando caminaba por los pasillos, parecía imitar el ritmo de alguien que ya no estaba allí.\n\nEl séptimo día, pasadas las ocho de la tarde, cuando los últimos oficinistas habían salido y las luces del vestíbulo bajaban a modo nocturno, Javier descendió por las escaleras con la chaqueta al brazo para cerrar el edificio.\n\nAl cruzar hacia la salida se detuvo en seco.\n\nLas puertas del ascensor número dos estaban abiertas de par en par.\n\nEn el centro exacto de la cabina iluminada estaba Rubén Navarro, de pie, con los brazos caídos a lo largo del cuerpo, completamente inmóvil y mirando fijo hacia el frente. No llevaba maletín ni chaqueta.\n\n—¿Rubén? —llamó Javier dando dos pasos hacia él—. ¿Qué haces ahí dentro? Ya cerramos.\n\nRubén no giró la cabeza ni parpadeó. Su mirada permaneció clavada en un punto vacío delante de las puertas, exactamente igual que la de alguien que espera una orden de servicio.\n\nSin que nadie tocara ningún botón, las hojas de acero comenzaron a deslizarse despacio desde ambos lados.\n\nJavier dio un paso adelante para detenerlas, pero se quedó helado al alzar la vista hacia el indicador digital sobre el dintel.\n\nJusto antes de que el acero encajara con un golpe sordo, ocultando la figura inmóvil de Rubén detrás del metal, la pantalla parpadeó en un rojo pálido y marcó con total claridad: menos uno.\n\nEl zumbido lento de los cables descendiendo bajo la losa del edificio resonó en el vestíbulo vacío. Javier retrocedió un paso comprendiendo al fin lo que las cámaras habían intentado mostrarle siete días atrás: el verdadero Rubén nunca había salido de aquel sótano imposible, y el hombre que había trabajado a su lado durante toda aquella semana no era más que uno de sus sustitutos.",
+    "relato_html": "<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El teléfono de guardia vibró sobre la mesilla a las dos y cinco de la madrugada con el zumbido seco de las alertas prioritarias. Rubén Navarro se frotó los ojos, apagó el aviso y leyó el mensaje de la central receptora: fallo de enclavamiento en el ascensor número dos de la Torre Mirador, detenido en planta baja con alarma de puerta abierta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Llamó al servicio técnico de la empresa de elevadores, pero el operador le avisó de que la única unidad de guardia estaba atrapada en una avería al otro lado de la ciudad y tardaría al menos dos horas. Como el edificio de oficinas estaba vacío y el pitido de la cabina acabaría disparando el aviso a la policía local, Rubén se puso el polo gris de mantenimiento, cogió su chaqueta técnica y condujo quince minutos por las avenidas desiertas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La Torre Mirador era un bloque moderno de ocho plantas acristaladas levantado sobre una losa maciza de hormigón junto al parque empresarial. No tenía garaje subterráneo ni trasteros bajo rasante; los coches aparcaban en la parcela exterior y las salas de calderas estaban en la azotea.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén pasó su tarjeta magnética por el torno del vestíbulo vacío. El aire olía a cera fría de suelo y al ozono leve de los cuadros eléctricos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Frente al mostrador de recepción desierto, las puertas de acero cepillado del ascensor número dos permanecían abiertas de par en par, iluminando el mármol con una luz blanca y fija. El zumbador ya había callado.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén dejó su maletín de herramientas junto al marco, comprobó la fotocélula con la palma de la mano y dio un paso hacia el interior de la cabina.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al mirar la botonera vertical de acero inoxidable, frunció el ceño.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Del cero al ocho, todos los pulsadores mostraban el desgaste habitual de años de uso. Pero debajo del cero, donde la semana anterior solo había una chapa lisa y continua, habían encajado un botón redondo más pequeño, perfectamente integrado en el metal, con un relieve nítido grabado en el centro: menos uno.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">«Qué demonios es esto», murmuró Rubén acercando la linterna al panel. No había marcas de taladro ni tornillos recientes alrededor del aro metálico. Parecía salido de fábrica así.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén sacó la llave triangular del bolsillo y giró el cierre oculto en el borde superior de la botonera para abatir la tapa de servicio y revisar el cableado trasero. Quería comprobar si la empresa de mantenimiento había montado una placa de repuesto de otro edificio sin anular el contacto sobrante.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La bisagra estaba dura y dio un tirón corto con ambas manos. Al soltarse de golpe, su muñeca izquierda resbaló hacia abajo y rozó el botón pequeño del extremo inferior.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0067-001-movil-guardia-mesilla-dos-cinco.webp\" alt=\"Escena oficial de El ascensor de la planta menos uno — Movil guardia mesilla dos cinco\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Movil guardia mesilla dos cinco</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Se oyó un clic limpio, distinto al sonido hueco del resto de pulsadores.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El borde del botón menos uno se encendió con una luz blanca fría. Al instante, las dos hojas de acero se deslizaron con rapidez y se cerraron con un golpe seco, dejando el maletín de herramientas fuera, sobre el mármol del vestíbulo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén soltó la tapa y pulsó varias veces el botón de abrir puertas y el cero. Ninguno respondió. La cabina dio un pequeño tirón hacia abajo y comenzó a descender.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">«Solo va a bajar hasta los amortiguadores del foso», pensó Rubén sujetándose a la barra metálica trasera mientras esperaba el tope a los tres segundos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Pero el tope no llegó.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Pasaron diez segundos. Luego treinta. El zumbido grave de los cables se volvió constante y uniforme, y la presión en los oídos le confirmó que no estaba parado: estaba bajando a velocidad plena por un hueco que no podía existir.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El indicador digital sobre la puerta dejó de mostrar el cero, parpadeó dos veces en blanco y se quedó fijo en menos uno.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén golpeó la tecla roja de parada de emergencia y luego el botón del interfono. Por la rejilla solo salió un silencio opaco, sin siquiera el ruido de línea habitual. Pasó un minuto entero. Luego dos. El aire dentro de la cabina se volvió seco, frío y cargado de un olor antiguo a polvo acumulado y plástico caliente.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Cuando llevaba casi tres minutos descendiendo —una profundidad que equivalía a decenas de plantas bajo tierra—, el ascensor frenó con suavidad milimétrica.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Las puertas se abrieron con un chirrido áspero.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén no se movió al principio. Delante de él se extendía un vestíbulo que copiaba palmo a palmo la planta baja de la Torre Mirador: el mismo mostrador curvo, las mismas columnas cuadradas y el mismo pasillo central hacia los despachos. Pero todo parecía abandonado desde hacía décadas.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0067-022-presion-oidos-zumbido-cables.webp\" alt=\"Escena oficial de El ascensor de la planta menos uno — Presion oidos zumbido cables\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Presion oidos zumbido cables</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Una capa fina de polvo gris cubría el suelo y el mostrador vacío. Varios paneles del falso techo colgaban torcidos con manchas de humedad seca, y los fluorescentes parpadeaban con un tono mortecino y verdoso. Sin embargo, desde el fondo del pasillo llegaba un sonido constante, mecánico y ordenado: decenas de teclados antiguos tecleando al mismo ritmo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén salió despacio de la cabina sin alejarse demasiado de las puertas abiertas y caminó unos metros hasta la primera mampara acristalada de oficinas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El aire allí dentro estaba quieto y frío.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En largas hileras de mesas metálicas grises había una veintena de personas sentadas frente a monitores gruesos de tubo catódico que proyectaban líneas verdes sobre pantallas negras. Todos vestían camisas arrugadas de tonos apagados y trabajaban sin hablar entre sí, con la espalda encorvada y las manos moviéndose sin pausa sobre los teclados.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al crujir una arenilla bajo la bota de Rubén, el empleado sentado en la primera mesa junto al cristal detuvo los dedos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Giró despacio el cuello hacia la mampara.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A Rubén se le vaciaron los pulmones de golpe.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El hombre que lo miraba al otro lado del vidrio tenía exactamente sus mismos treinta y cuatro años, su misma barba corta oscura, sus mismas ojeras y la pequeña cicatriz horizontal que Rubén se había hecho de niño sobre la ceja derecha.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Antes de que pudiera dar un paso atrás, la persona de la segunda mesa levantó la cabeza. Luego la tercera. Luego cinco más a lo largo de la sala entera.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Todos llevaban su rostro. Algunos parecían más pálidos, otros más cansados, con la mirada fija y ausente de quien lleva años frente a la misma pantalla, pero cada facción era idéntica a la suya.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Ninguno se levantó ni habló. Se limitaron a observarlo en silencio desde detrás del cristal polvoriento.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0067-044-ruben-rodea-mostrador-archivo.webp\" alt=\"Escena oficial de El ascensor de la planta menos uno — Ruben rodea mostrador archivo\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Ruben rodea mostrador archivo</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén dio media vuelta y corrió hacia el vestíbulo con el corazón golpeándole las sienes.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A tres pasos del ascensor, las puertas de acero comenzaron a cerrarse solas. Estiró el brazo gritando, pero las hojas encajaron con un golpe metálico justo delante de sus nudillos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Por encima del dintel, la estrecha pantalla de avisos de la cabina borró el número de planta y encendió un texto lento en letras verdes brillantes:</p>\n<blockquote class=\"my-6 pl-4 border-l-2 border-crimson italic text-text-muted text-base sm:text-lg font-serif\">«Empleado localizado. Procediendo a reincorporación.»</blockquote>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén golpeó el botón de llamada con la palma abierta una y otra vez. La luz no se encendía. El vestíbulo entero parecía estrecharse a su alrededor mientras el tecleo rítmico volvía a reanudarse detrás de las mamparas, como si las decenas de rostros idénticos hubieran retomado su tarea en espera de algo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Desesperado buscando unas escaleras de servicio, rodeó el mostrador cubierto de polvo y empujó la puerta entreabierta del cuarto de archivo que en la planta real guardaba los planos de obra.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Dentro, sobre una mesa coja, había un archivador metálico abierto con decenas de carpetas ordenadas por años desde la fecha exacta en que se inauguró la Torre Mirador.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén iluminó las etiquetas con su linterna temblorosa. No eran facturas ni contratos de inquilinos. Eran partes de mantenimiento nocturno firmados por electricistas, técnicos de clima, operarios de red y vigilantes de los últimos veinte años.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Abrió al azar tres expedientes antiguos. Cada ficha mostraba el nombre de un técnico desaparecido durante una intervención de madrugada en el ascensor número dos, acompañado siempre por el mismo sello gris en la parte inferior: «Sustitución completada en superficie. Unidad original reincorporada a planta menos uno.»</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al pasar a la última carpeta, todavía sin polvo encima, vio su propio nombre impreso en la pestaña y la fecha de aquella misma noche.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En ese instante, en el vestíbulo exterior sonó el timbre suave de unas puertas metálicas abriéndose.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén soltó la carpeta, salió corriendo del cuarto y vio el ascensor número dos abierto otra vez, vacío, con la luz blanca parpadeando dentro. Se lanzó al interior sin mirar hacia las mamparas, aporreó el botón del cero hasta que las hojas se cerraron y cerró los ojos apretando la espalda contra el acero frío mientras la cabina empezaba a ascender.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0067-066-cctv-dos-veinte-ruben-entra.webp\" alt=\"Escena oficial de El ascensor de la planta menos uno — Cctv dos veinte ruben entra\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Cctv dos veinte ruben entra</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Cuando las puertas se abrieron por fin en el vestíbulo limpio de la planta baja, su maletín seguía intacto sobre el mármol. Rubén lo agarró sin detenerse, cruzó el torno casi corriendo y salió a la calle helada sin mirar atrás.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A las ocho en punto de la mañana siguiente, Javier Salcedo, el encargado de instalaciones de la Torre Mirador, levantó la vista de su café cuando llamaron con dos golpes medidos a la puerta de su despacho.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Era Rubén Navarro. Llevaba el polo gris perfectamente planchado, el pelo peinado con pulcritud y una expresión serena, casi impasible.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Buenos días, Javier —dijo Rubén entrando y dejando un folio impreso sobre la mesa—. Te traigo el parte de la incidencia de anoche en el ascensor dos. He bloqueado el cuadro y dejado el aviso para que quede fuera de servicio hasta que venga la contrata.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Todo bien ahí abajo? —preguntó Javier ojeando el informe—. Me ha llegado la alerta a las dos y pico, pero cuando he querido devolverte la llamada ya no había cobertura.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Todo resuelto —contestó Rubén con un tono llano, sin un matiz de cansancio ni sobresalto—. Solo un fallo de botonera. Voy a revisar las bombas de presión de la cuarta planta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Salió del despacho cerrando la puerta con suavidad.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Javier se quedó mirando el informe un momento. Conocía a Rubén desde hacía cinco años: después de una salida a las dos de la madrugada siempre llegaba con ojeras, refunfuñando por el café malo de la máquina y contando con detalle qué relé se había quemado. Aquel hombre que acababa de salir parecía más bien un extraño recitando un guion aprendido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Intrigado, Javier abrió en su monitor la consola de las cámaras de seguridad del vestíbulo principal y buscó la grabación de las dos de la madrugada.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A las dos y veinte vio entrar a Rubén por el torno con su maletín de herramientas. Lo vio detenerse frente al ascensor número dos, examinar el marco, dejar el maletín fuera y entrar en la cabina. Un minuto después, las puertas se cerraron de golpe.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Javier adelantó la barra de tiempo a velocidad rápida esperando verlo volver a salir.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0067-087-vestibulo-vacio-javier-retrocede.webp\" alt=\"Escena oficial de El ascensor de la planta menos uno — Vestibulo vacio javier retrocede\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Vestibulo vacio javier retrocede</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Las dos y media. Las tres. Las cuatro. Las cinco de la madrugada. El vestíbulo permaneció completamente desierto con el maletín apoyado junto a las puertas cerradas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Ni siquiera a las seis, cuando llegó la empresa de limpieza, volvió a abrirse el ascensor dos. El maletín, misteriosamente, ya no estaba allí al cambiar el plano tras un breve parpadeo de la cámara a las tres y doce, pero Rubén jamás salió de la cabina en toda la grabación.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Con el pulso acelerado, Javier saltó al vídeo de las ocho menos cinco de aquella misma mañana. En la cámara de la entrada exterior, Rubén aparecía caminando tranquilo por la acera desde el aparcamiento, pasaba su tarjeta por el torno y subía hacia los despachos como si nada hubiera ocurrido.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Durante la semana siguiente, Javier observó a Rubén desde lejos sin encontrar palabras para plantear una sospecha que sonaba absurda. La contrata revisó el ascensor dos el martes, aseguró que la botonera era normal y lo puso de nuevo en marcha.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén siguió acudiendo cada mañana a la hora exacta. No se equivocaba en ninguna orden de trabajo, no dejaba una herramienta fuera de su sitio y respondía siempre con frases breves y corteses. Pero nunca hablaba de su familia, nunca reía con los de recepción y, cuando caminaba por los pasillos, parecía imitar el ritmo de alguien que ya no estaba allí.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El séptimo día, pasadas las ocho de la tarde, cuando los últimos oficinistas habían salido y las luces del vestíbulo bajaban a modo nocturno, Javier descendió por las escaleras con la chaqueta al brazo para cerrar el edificio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al cruzar hacia la salida se detuvo en seco.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Las puertas del ascensor número dos estaban abiertas de par en par.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En el centro exacto de la cabina iluminada estaba Rubén Navarro, de pie, con los brazos caídos a lo largo del cuerpo, completamente inmóvil y mirando fijo hacia el frente. No llevaba maletín ni chaqueta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Rubén? —llamó Javier dando dos pasos hacia él—. ¿Qué haces ahí dentro? Ya cerramos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén no giró la cabeza ni parpadeó. Su mirada permaneció clavada en un punto vacío delante de las puertas, exactamente igual que la de alguien que espera una orden de servicio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Sin que nadie tocara ningún botón, las hojas de acero comenzaron a deslizarse despacio desde ambos lados.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Javier dio un paso adelante para detenerlas, pero se quedó helado al alzar la vista hacia el indicador digital sobre el dintel.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Justo antes de que el acero encajara con un golpe sordo, ocultando la figura inmóvil de Rubén detrás del metal, la pantalla parpadeó en un rojo pálido y marcó con total claridad: menos uno.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El zumbido lento de los cables descendiendo bajo la losa del edificio resonó en el vestíbulo vacío. Javier retrocedió un paso comprendiendo al fin lo que las cámaras habían intentado mostrarle siete días atrás: el verdadero Rubén nunca había salido de aquel sótano imposible, y el hombre que había trabajado a su lado durante toda aquella semana no era más que uno de sus sustitutos.</p>",
+    "locucion": {
+      "es_ES": {
+        "voz": "Álvaro (es-ES-AlvaroNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz máster y vídeo"
+      },
+      "es_LAT": {
+        "voz": "Alonso (es-US-AlonsoNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz neutra latinoamericana"
+      },
+      "en_US": {
+        "voz": "Christopher (en-US-ChristopherNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Narración internacional en inglés"
+      },
+      "pt_BR": {
+        "voz": "Antonio (pt-BR-AntonioNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en portugués de Brasil"
+      },
+      "de_DE": {
+        "voz": "Killian (de-DE-KillianNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en alemán de Alemania"
+      }
+    },
+    "estado": "estreno",
+    "publicado": false,
+    "fecha_publicacion": null,
+    "fecha_publicacion_ts": null
+  },
+  {
+    "id": "0066",
+    "slug": "el-companero-del-turno-anterior",
+    "pagina_url": "relatos/0066-el-companero-del-turno-anterior.html",
+    "titulo": "El compañero del turno anterior",
+    "sinopsis": "Álvaro Bermúdez acaba de incorporarse como vigilante nocturno en un hospital antiguo donde nunca llega a coincidir cara a cara con su relevo de la tarde, que siempre le deja las novedades escritas en una nota sobre la mesa. Una madrugada encuentra un aviso inquietante: si a las tres en punto llama la habitación trescientos catorce, no debe contestar porque esa habitación no existe. Cuando el teléfono suena a la hora exacta y decide subir a comprobar el pasillo, descubre que hay turnos que no se acaban al amanecer.",
+    "categoria": "suspense",
+    "categoria_nombre": "Suspense",
+    "generos": [
+      "Suspense"
+    ],
+    "palabras": 2122,
+    "lectura_min": 10,
+    "duracion_audio": "14:05",
+    "duracion_segundos": 845.48,
+    "youtube_id": "4GsoCdGU00Y",
+    "youtube_url": "https://www.youtube.com/watch?v=4GsoCdGU00Y",
+    "portada": "assets/images/portadas/0066-el-companero-del-turno-anterior.webp",
+    "personajes": [
+      {
+        "id": "0066-p1",
+        "nombre": "Álvaro Bermúdez",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0066-personaje-01-alvaro-bermudez-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0066-personaje-01-alvaro-bermudez-cuerpo.webp"
+      },
+      {
+        "id": "0066-p2",
+        "nombre": "Fermín Morales",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0066-personaje-02-fermin-morales-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0066-personaje-02-fermin-morales-cuerpo.webp"
+      },
+      {
+        "id": "0066-p3",
+        "nombre": "Clara Peñalva",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0066-personaje-03-clara-penalva-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0066-personaje-03-clara-penalva-cuerpo.webp"
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "Cinco noches sin relevo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:00."
+      },
+      {
+        "tiempo": "00:33",
+        "segundos": 33,
+        "titulo": "Las notas de Fermín Morales",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:33."
+      },
+      {
+        "tiempo": "01:05",
+        "segundos": 65,
+        "titulo": "La habitación trescientos catorce",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:05."
+      },
+      {
+        "tiempo": "01:34",
+        "segundos": 94,
+        "titulo": "Los planos de la tercera planta",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:34."
+      },
+      {
+        "tiempo": "02:10",
+        "segundos": 130,
+        "titulo": "Esperando las tres en punto",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:10."
+      },
+      {
+        "tiempo": "02:39",
+        "segundos": 159,
+        "titulo": "Extensión trescientos catorce",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:39."
+      },
+      {
+        "tiempo": "03:16",
+        "segundos": 196,
+        "titulo": "Una voz pidiendo ayuda",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:16."
+      },
+      {
+        "tiempo": "03:57",
+        "segundos": 237,
+        "titulo": "Camino al ala vieja",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:57."
+      },
+      {
+        "tiempo": "04:22",
+        "segundos": 262,
+        "titulo": "El corredor de la tercera planta",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:22."
+      },
+      {
+        "tiempo": "04:57",
+        "segundos": 297,
+        "titulo": "La puerta verde sin número",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:57."
+      },
+      {
+        "tiempo": "05:36",
+        "segundos": 336,
+        "titulo": "Seis camas hacia la pared",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:36."
+      },
+      {
+        "tiempo": "06:17",
+        "segundos": 377,
+        "titulo": "El hombre en uniforme",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:17."
+      },
+      {
+        "tiempo": "06:52",
+        "segundos": 412,
+        "titulo": "Una tarjeta de hace treinta años",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:52."
+      },
+      {
+        "tiempo": "07:25",
+        "segundos": 445,
+        "titulo": "Un pasillo sin puertas",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:25."
+      },
+      {
+        "tiempo": "07:56",
+        "segundos": 476,
+        "titulo": "El turno de noche ha terminado",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:56."
+      },
+      {
+        "tiempo": "08:32",
+        "segundos": 512,
+        "titulo": "Huida hacia el amanecer",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 08:32."
+      },
+      {
+        "tiempo": "09:12",
+        "segundos": 552,
+        "titulo": "El hospital a plena luz",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:12."
+      },
+      {
+        "tiempo": "09:47",
+        "segundos": 587,
+        "titulo": "Nadie se llama Fermín Morales",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:47."
+      },
+      {
+        "tiempo": "10:23",
+        "segundos": 623,
+        "titulo": "La hoja en blanco",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:23."
+      },
+      {
+        "tiempo": "11:03",
+        "segundos": 663,
+        "titulo": "El archivo del sótano",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 11:03."
+      },
+      {
+        "tiempo": "11:38",
+        "segundos": 698,
+        "titulo": "El vigilante desaparecido",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 11:38."
+      },
+      {
+        "tiempo": "12:00",
+        "segundos": 720,
+        "titulo": "Regreso a las once menos cinco",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 12:00."
+      },
+      {
+        "tiempo": "12:30",
+        "segundos": 750,
+        "titulo": "Esta noche te toca a ti",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 12:30."
+      },
+      {
+        "tiempo": "13:09",
+        "segundos": 789,
+        "titulo": "La ficha de hace treinta años",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:09."
+      },
+      {
+        "tiempo": "13:42",
+        "segundos": 822,
+        "titulo": "Un turno que nunca terminó",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:42."
+      }
+    ],
+    "escenas_ilustraciones": [
+      {
+        "src": "assets/images/escenas/0066-001-vestibulo-ala-vieja-garita-vacia.webp",
+        "caption": "Ilustración de escena: Vestibulo ala vieja garita vacia",
+        "alt": "Escena oficial de El compañero del turno anterior — Vestibulo ala vieja garita vacia"
+      },
+      {
+        "src": "assets/images/escenas/0066-021-alvaro-incorpora-pidiendo-planta.webp",
+        "caption": "Ilustración de escena: Alvaro incorpora pidiendo planta",
+        "alt": "Escena oficial de El compañero del turno anterior — Alvaro incorpora pidiendo planta"
+      },
+      {
+        "src": "assets/images/escenas/0066-041-alvaro-tropieza-mesilla-retrocede.webp",
+        "caption": "Ilustración de escena: Alvaro tropieza mesilla retrocede",
+        "alt": "Escena oficial de El compañero del turno anterior — Alvaro tropieza mesilla retrocede"
+      },
+      {
+        "src": "assets/images/escenas/0066-061-clara-mira-papel-extraneza.webp",
+        "caption": "Ilustración de escena: Clara mira papel extraneza",
+        "alt": "Escena oficial de El compañero del turno anterior — Clara mira papel extraneza"
+      },
+      {
+        "src": "assets/images/escenas/0066-080-ascensor-telefono-primer-turno.webp",
+        "caption": "Ilustración de escena: Ascensor telefono primer turno",
+        "alt": "Escena oficial de El compañero del turno anterior — Ascensor telefono primer turno"
+      }
+    ],
+    "relato_raw": "Durante sus primeras cinco noches en el Hospital San Marcos, Álvaro Bermúdez no se cruzó ni una sola vez con el vigilante del turno de tarde. Cuando fichaba a las once menos cinco en la garita acristalada junto a la entrada del ala vieja, la silla todavía guardaba una leve tibieza y sobre el secante verde reposaba siempre una hoja arrancada del bloc de incidencias.\n\nLa letra era alta, apretada e inclinada hacia la derecha, trazada con bolígrafo azul. Fermín Morales anotaba detalles corrientes: una cerradura dura en lavandería, un foco fundido en el patio interior, una camilla dejada junto al montacargas. Firmaba con sus iniciales y ponía encima un pisapapeles redondo de vidrio empañado.\n\nAquella sexta noche, el silencio del vestíbulo parecía más denso. Olía a lejía diluida, a radiadores de hierro y a papel húmedo. Álvaro dejó su termo junto a los monitores, se abrochó la camisa gris de uniforme y levantó el pisapapeles para leer el parte.\n\nNo había lista de averías ni resumen de rondas. Solo dos líneas clavadas con fuerza en el papel.\n\n«Si a las tres en punto te llama la habitación trescientos catorce, no contestes. Esa habitación no existe.»\n\nÁlvaro frunció el ceño y releyó la frase buscando una broma de veterano para probar los nervios del novato. Dio la vuelta a la hoja, pero el reverso estaba en blanco.\n\nAbrió el cajón lateral del mostrador y sacó los planos plastificados de evacuación. Buscó la tercera planta del ala antigua y siguió con el índice la hilera de rectángulos numerados a lo largo del pasillo norte. Trescientos diez, trescientos once, trescientos doce y trescientos trece.\n\nDespués de la trescientos trece no había nada. El trazo negro cerraba el corredor con un muro ciego de ladrillo y un hueco de bajantes sin puerta.\n\n«Se ha equivocado de número o quiere tomarme el pelo», murmuró Álvaro, dejando la nota doblada junto al teléfono interno.\n\n* * *\n\nLa madrugada avanzó lenta entre rondas por los sótanos vacíos y los pasillos donde las suelas de goma de Álvaro resonaban contra el terrazo desgastado. A las dos y media regresó a la garita, se sirvió medio vaso de café templado y miró el reloj de pared con marco gris.\n\nLas agujas se acercaban en silencio a las tres en punto.\n\nÁlvaro pensó que no ocurriría nada. Que la nota de Fermín era una novatada torpe y que a las tres y cinco se reiría de haber mirado el reloj.\n\nA las tres en punto, el teléfono interno soltó un timbrazo seco que llenó el cubículo entero.\n\nÁlvaro dejó el vaso sobre la mesa. Miró la pequeña pantalla verde incrustada sobre el teclado. Entre parpadeos lentos aparecía un único código: extensión trescientos catorce.\n\nEl teléfono sonó una segunda vez, luego una tercera. Cada timbre parecía vibrar en los cristales de la garita.\n\n«Una línea cruzada en la centralita», pensó acercando la mano al auricular. «O un paciente desorientado que ha encontrado un teléfono de pasillo.»\n\nDescolgó al cuarto timbre.\n\n—Seguridad, buenas noches —dijo con voz firme—. ¿Quién habla?\n\nAl principio solo se oyó un siseo húmedo, como aire colándose por una tubería. Luego, muy lejos, surgió una voz ronca, quebrada al respirar.\n\n—Por favor... —susurró al otro lado—. Habitación trescientos catorce... no puedo moverme... que venga alguien...\n\n—¿Señor? ¿En qué planta está exactamente? —preguntó Álvaro incorporándose de golpe—. La trescientos catorce no figura en el cuadro. Dígame dónde está y subo ahora mismo.\n\nLa respiración se cortó en un jadeo seco, seguido de un clic metálico. La línea quedó muerta.\n\nÁlvaro colgó con el pulso acelerado. No podía ignorar una llamada de auxilio en un hospital, por absurda que fuera la numeración. Cogió la linterna pesada, comprobó las llaves maestras en el cinturón y salió hacia el ascensor de servicio del ala vieja.\n\n* * *\n\nLas puertas metálicas se abrieron en la tercera planta con un chirrido lento. El corredor seguía en la penumbra nocturna: solo una de cada tres lámparas de techo permanecía encendida, arrojando charcos de luz pálida sobre el terrazo gris.\n\nÁlvaro avanzó mirando las placas de latón atornilladas junto a cada marco. Trescientos nueve. Trescientos diez. Trescientos once. Todas las habitaciones de aquel ala permanecían cerradas desde hacía años, pero allí arriba el aire era más frío y olía a éter viejo y algodón húmedo.\n\nLlegó a la trescientos doce y luego a la trescientos trece. Se detuvo mirando el fondo del pasillo, donde según el plano debía levantarse un muro ciego de ladrillo.\n\nNo había ningún muro.\n\nTres pasos más allá de la trescientos trece, el corredor seguía un tramo breve hasta una puerta doble de madera pintada de verde hospitalario desvaído. No tenía número ni placa, pero una rendija vertical dejaba escapar una claridad amarillenta.\n\nA Álvaro se le secó la garganta. Levantó la linterna a la altura del hombro y empujó la hoja derecha con la punta de los dedos. Las bisagras no hicieron ruido.\n\nLa sala era más amplia que las habitaciones modernas del hospital. Dos hileras de camas metálicas con cabeceros blancos desconchados ocupaban ambos lados bajo unos tubos fluorescentes amarillentos que zumbaban sin pausa.\n\nTodas las camas estaban ocupadas.\n\nSeis figuras cubiertas con sábanas finas yacían de costado, inmóviles, con el rostro vuelto hacia la pared. Nadie tosía. Nadie se giraba al oír sus pasos. Ningún pecho parecía subir ni bajar bajo la tela.\n\n—¿Hola? —llamó Álvaro en voz baja desde el umbral—. ¿Alguien ha llamado a seguridad?\n\nNadie respondió.\n\nÁlvaro dio dos pasos hacia dentro, pasando la mirada de cama en cama hasta la última del rincón derecho, junto a una ventana con la persiana metálica bajada hasta el alféizar.\n\nLa figura tendida allí no llevaba camisón de hospital.\n\nLlevaba una camisa gris de seguridad con charreteras oscuras y un pantalón azul marino idéntico al suyo, aunque de corte más antiguo y desgastado en los codos. Seguía vuelto hacia el yeso amarillo, rígido, pero al inclinarse Álvaro vio el perfil quieto de un hombre de unos cincuenta años, con bigote canoso recortado y los ojos abiertos fijos en el muro.\n\nPrendida en el bolsillo izquierdo de la camisa brillaba una tarjeta de identificación plastificada y amarillenta.\n\nÁlvaro enfocó la linterna sobre ella. Bajo la fotografía borrosa figuraba el nombre en tinta negra corrida: Fermín Morales. Y debajo, en el recuadro de validez, una fecha de hace exactamente treinta años.\n\n* * *\n\nUn frío helado le bajó por la nuca. Álvaro dio un paso atrás sin apartar los ojos de la cama, tropezó con una mesilla metálica vacía y retrocedió de golpe hasta salir al pasillo.\n\nEn cuanto sus botas pisaron el terrazo, la puerta verde de la trescientos catorce se cerró sola, encajando el pestillo con un chasquido limpio.\n\nÁlvaro giró hacia el ascensor con la respiración disparada y se quedó clavado en el sitio.\n\nA izquierda y derecha ya no quedaba ninguna puerta. Las hojas de madera, los marcos y las placas de latón de las habitaciones anteriores habían desaparecido. Ante él solo se extendía un túnel largo de azulejo blanco y suelo gris, cerrándose hacia la oscuridad.\n\nAl fondo del corredor, el primer tubo fluorescente dio un chispazo seco y se apagó.\n\nLuego cayó el siguiente. Y el siguiente. La oscuridad avanzaba hacia él lámpara a lámpara con un golpeteo eléctrico que retumbaba en el techo.\n\nLos altavoces empotrados chisporrotearon con un acople agudo. Una voz femenina, plana y metálica, resonó por toda la planta como si hablara desde un pozo.\n\n—Atención al personal —anunció la megafonía—. El turno de noche ha terminado. El turno de noche ha terminado.\n\nÁlvaro echó a correr mientras las luces morían detrás de sus talones. Corrió sin mirar atrás, con la linterna rebotando contra los azulejos blancos, ahogado por el olor denso a antiséptico viejo. Cuando el penúltimo fluorescente parpadeó sobre su cabeza, distinguió a la derecha un rótulo verde apagado y una puerta metálica con barra antipánico.\n\nSe lanzó contra el acero con el hombro entero.\n\nLa barra cedió con un estruendo. Álvaro bajó las escaleras de emergencia de tres en tres peldaños, sin contar cuántas plantas descendía, hasta empujar la salida al patio exterior justo cuando un cielo gris pálido despuntaba sobre los tejados.\n\n* * *\n\nNo durmió ni una hora al llegar a su piso. Se duchó intentando quitarse el frío de los huesos, se puso ropa de calle y a las diez de la mañana volvió al Hospital San Marcos.\n\nA plena luz del día el edificio parecía otro lugar. Había médicos cruzando el vestíbulo, familiares con bolsas de fruta y el murmullo habitual de las consultas. Álvaro fue directo al despacho acristalado de administración y llamó con los nudillos.\n\nClara Peñalva, responsable de personal del turno de mañana, levantó la vista de sus carpetas y le indicó que pasara.\n\n—Buenos días, Clara —dijo Álvaro apoyándose en el escritorio—. Perdona la molestia fuera de turno, pero necesito comprobar una cosa sobre mi relevo de tarde en el ala vieja. Fermín Morales.\n\nClara dejó el bolígrafo y frunció el ceño.\n\n—¿Fermín Morales? —repitió abriendo la plantilla en su ordenador—. Aquí solo tenemos dos puestos de vigilancia nocturna y ninguno lleva ese nombre. Además, el ala vieja no tiene turno de tarde desde hace años; solo vigilancia perimetral de noche por el archivo y los cuadros eléctricos.\n\n—No puede ser —insistió Álvaro sacando del bolsillo la hoja doblada—. Llevo toda la semana leyendo sus partes de relevo. Me dejó esta nota ayer sobre la mesa.\n\nExtendió el papel sobre el escritorio. Clara bajó la vista y luego miró a Álvaro con extrañeza.\n\n—Álvaro... esta hoja está en blanco —dijo despacio—. Y lleva el membrete antiguo del hospital, el que dejamos de imprimir hace más de dos décadas.\n\nÁlvaro miró la mesa. El papel seguía arrugado por los pliegues, pero el bolígrafo azul había desaparecido por completo. No quedaba un solo trazo.\n\nSe le encogió el estómago. Murmuró una disculpa, recogió la hoja y bajó hasta el archivo histórico del sótano, donde la puerta de malla quedaba abierta por la mañana.\n\nDurante casi una hora revolvió cajas polvorientas de prensa local y partes de hace treinta años. Dentro de una funda de plástico opaco etiquetada con aquel otoño antiguo encontró un recorte de periódico doblado por la mitad.\n\nEl titular descolorido hablaba de una búsqueda sin resultados tras la desaparición de un vigilante nocturno durante su primera semana de servicio en la tercera planta del Hospital San Marcos. La fotografía estaba borrosa y la zona del rostro aparecía manchada por la humedad. El texto señalaba que el compañero que debía relevarlo no lo vio salir y que en la garita solo hallaron un termo sin terminar y una hoja arrancada del bloc.\n\nÁlvaro cerró la carpeta, se la guardó bajo la chaqueta y salió del hospital con la sensación de pisar vidrio fino.\n\n* * *\n\nAl caer la noche, aunque se había prometido no regresar, sus pies lo llevaron de nuevo a la entrada lateral del ala vieja a las once menos cinco. No sintió que decidiera ir; sintió que la calle entera lo empujaba hacia la garita acristalada.\n\nEl vestíbulo estaba otra vez silencioso y frío. La luz verde de los monitores parpadeaba en el cristal.\n\nSobre el secante de la mesa, sujeta bajo el pisapapeles de vidrio empañado, había una nueva hoja arrancada del bloc antiguo.\n\nÁlvaro se acercó sin encender la lámpara grande. Esta vez la tinta azul seguía allí, fresca, con aquella letra alta e inclinada que ya conocía de memoria.\n\n«Gracias por cubrirme ayer. Esta noche te toca a ti.»\n\nEl aire se quedó inmóvil en la garita.\n\nCon las manos heladas, Álvaro sacó la carpeta gris del sótano y la abrió junto a la nota. Detrás del recorte de prensa había un segundo documento que por la mañana no había llegado a desplegar: la copia original del expediente de seguridad y la ficha de personal desaparecido firmada por la dirección hacía treinta años.\n\nDesplegó la cartulina con los dedos rígidos.\n\nEn la esquina superior derecha había una fotografía de carné en blanco y negro, nítida, grapada sobre el membrete oficial. Era su propio rostro, con la misma camisa gris de uniforme y el mismo gesto serio.\n\nDebajo figuraba su nombre completo, escrito a máquina sin una errata: Álvaro Bermúdez. Estado del servicio: desaparecido en guardia nocturna en la tercera planta. Fecha del último fichaje: exactamente treinta años atrás.\n\nA su espalda, el reloj de pared dio un salto seco al marcar las once en punto.\n\nEn el pasillo oscuro del otro lado del cristal sonó el timbre metálico de un ascensor antiguo deteniéndose en la planta baja, y sobre el escritorio el teléfono interno comenzó a emitir un leve zumbido eléctrico, esperando de nuevo las tres de la madrugada. Su primer turno nunca había terminado.",
+    "relato_html": "<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Durante sus primeras cinco noches en el Hospital San Marcos, Álvaro Bermúdez no se cruzó ni una sola vez con el vigilante del turno de tarde. Cuando fichaba a las once menos cinco en la garita acristalada junto a la entrada del ala vieja, la silla todavía guardaba una leve tibieza y sobre el secante verde reposaba siempre una hoja arrancada del bloc de incidencias.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La letra era alta, apretada e inclinada hacia la derecha, trazada con bolígrafo azul. Fermín Morales anotaba detalles corrientes: una cerradura dura en lavandería, un foco fundido en el patio interior, una camilla dejada junto al montacargas. Firmaba con sus iniciales y ponía encima un pisapapeles redondo de vidrio empañado.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Aquella sexta noche, el silencio del vestíbulo parecía más denso. Olía a lejía diluida, a radiadores de hierro y a papel húmedo. Álvaro dejó su termo junto a los monitores, se abrochó la camisa gris de uniforme y levantó el pisapapeles para leer el parte.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">No había lista de averías ni resumen de rondas. Solo dos líneas clavadas con fuerza en el papel.</p>\n<blockquote class=\"my-6 pl-4 border-l-2 border-crimson italic text-text-muted text-base sm:text-lg font-serif\">«Si a las tres en punto te llama la habitación trescientos catorce, no contestes. Esa habitación no existe.»</blockquote>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro frunció el ceño y releyó la frase buscando una broma de veterano para probar los nervios del novato. Dio la vuelta a la hoja, pero el reverso estaba en blanco.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Abrió el cajón lateral del mostrador y sacó los planos plastificados de evacuación. Buscó la tercera planta del ala antigua y siguió con el índice la hilera de rectángulos numerados a lo largo del pasillo norte. Trescientos diez, trescientos once, trescientos doce y trescientos trece.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Después de la trescientos trece no había nada. El trazo negro cerraba el corredor con un muro ciego de ladrillo y un hueco de bajantes sin puerta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">«Se ha equivocado de número o quiere tomarme el pelo», murmuró Álvaro, dejando la nota doblada junto al teléfono interno.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La madrugada avanzó lenta entre rondas por los sótanos vacíos y los pasillos donde las suelas de goma de Álvaro resonaban contra el terrazo desgastado. A las dos y media regresó a la garita, se sirvió medio vaso de café templado y miró el reloj de pared con marco gris.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Las agujas se acercaban en silencio a las tres en punto.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro pensó que no ocurriría nada. Que la nota de Fermín era una novatada torpe y que a las tres y cinco se reiría de haber mirado el reloj.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0066-001-vestibulo-ala-vieja-garita-vacia.webp\" alt=\"Escena oficial de El compañero del turno anterior — Vestibulo ala vieja garita vacia\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Vestibulo ala vieja garita vacia</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A las tres en punto, el teléfono interno soltó un timbrazo seco que llenó el cubículo entero.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro dejó el vaso sobre la mesa. Miró la pequeña pantalla verde incrustada sobre el teclado. Entre parpadeos lentos aparecía un único código: extensión trescientos catorce.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El teléfono sonó una segunda vez, luego una tercera. Cada timbre parecía vibrar en los cristales de la garita.</p>\n<blockquote class=\"my-6 pl-4 border-l-2 border-crimson italic text-text-muted text-base sm:text-lg font-serif\">«Una línea cruzada en la centralita», pensó acercando la mano al auricular. «O un paciente desorientado que ha encontrado un teléfono de pasillo.»</blockquote>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Descolgó al cuarto timbre.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Seguridad, buenas noches —dijo con voz firme—. ¿Quién habla?</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al principio solo se oyó un siseo húmedo, como aire colándose por una tubería. Luego, muy lejos, surgió una voz ronca, quebrada al respirar.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Por favor... —susurró al otro lado—. Habitación trescientos catorce... no puedo moverme... que venga alguien...</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Señor? ¿En qué planta está exactamente? —preguntó Álvaro incorporándose de golpe—. La trescientos catorce no figura en el cuadro. Dígame dónde está y subo ahora mismo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La respiración se cortó en un jadeo seco, seguido de un clic metálico. La línea quedó muerta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro colgó con el pulso acelerado. No podía ignorar una llamada de auxilio en un hospital, por absurda que fuera la numeración. Cogió la linterna pesada, comprobó las llaves maestras en el cinturón y salió hacia el ascensor de servicio del ala vieja.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Las puertas metálicas se abrieron en la tercera planta con un chirrido lento. El corredor seguía en la penumbra nocturna: solo una de cada tres lámparas de techo permanecía encendida, arrojando charcos de luz pálida sobre el terrazo gris.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0066-021-alvaro-incorpora-pidiendo-planta.webp\" alt=\"Escena oficial de El compañero del turno anterior — Alvaro incorpora pidiendo planta\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Alvaro incorpora pidiendo planta</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro avanzó mirando las placas de latón atornilladas junto a cada marco. Trescientos nueve. Trescientos diez. Trescientos once. Todas las habitaciones de aquel ala permanecían cerradas desde hacía años, pero allí arriba el aire era más frío y olía a éter viejo y algodón húmedo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Llegó a la trescientos doce y luego a la trescientos trece. Se detuvo mirando el fondo del pasillo, donde según el plano debía levantarse un muro ciego de ladrillo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">No había ningún muro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Tres pasos más allá de la trescientos trece, el corredor seguía un tramo breve hasta una puerta doble de madera pintada de verde hospitalario desvaído. No tenía número ni placa, pero una rendija vertical dejaba escapar una claridad amarillenta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A Álvaro se le secó la garganta. Levantó la linterna a la altura del hombro y empujó la hoja derecha con la punta de los dedos. Las bisagras no hicieron ruido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La sala era más amplia que las habitaciones modernas del hospital. Dos hileras de camas metálicas con cabeceros blancos desconchados ocupaban ambos lados bajo unos tubos fluorescentes amarillentos que zumbaban sin pausa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Todas las camas estaban ocupadas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Seis figuras cubiertas con sábanas finas yacían de costado, inmóviles, con el rostro vuelto hacia la pared. Nadie tosía. Nadie se giraba al oír sus pasos. Ningún pecho parecía subir ni bajar bajo la tela.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Hola? —llamó Álvaro en voz baja desde el umbral—. ¿Alguien ha llamado a seguridad?</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Nadie respondió.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro dio dos pasos hacia dentro, pasando la mirada de cama en cama hasta la última del rincón derecho, junto a una ventana con la persiana metálica bajada hasta el alféizar.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La figura tendida allí no llevaba camisón de hospital.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Llevaba una camisa gris de seguridad con charreteras oscuras y un pantalón azul marino idéntico al suyo, aunque de corte más antiguo y desgastado en los codos. Seguía vuelto hacia el yeso amarillo, rígido, pero al inclinarse Álvaro vio el perfil quieto de un hombre de unos cincuenta años, con bigote canoso recortado y los ojos abiertos fijos en el muro.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0066-041-alvaro-tropieza-mesilla-retrocede.webp\" alt=\"Escena oficial de El compañero del turno anterior — Alvaro tropieza mesilla retrocede\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Alvaro tropieza mesilla retrocede</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Prendida en el bolsillo izquierdo de la camisa brillaba una tarjeta de identificación plastificada y amarillenta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro enfocó la linterna sobre ella. Bajo la fotografía borrosa figuraba el nombre en tinta negra corrida: Fermín Morales. Y debajo, en el recuadro de validez, una fecha de hace exactamente treinta años.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Un frío helado le bajó por la nuca. Álvaro dio un paso atrás sin apartar los ojos de la cama, tropezó con una mesilla metálica vacía y retrocedió de golpe hasta salir al pasillo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En cuanto sus botas pisaron el terrazo, la puerta verde de la trescientos catorce se cerró sola, encajando el pestillo con un chasquido limpio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro giró hacia el ascensor con la respiración disparada y se quedó clavado en el sitio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A izquierda y derecha ya no quedaba ninguna puerta. Las hojas de madera, los marcos y las placas de latón de las habitaciones anteriores habían desaparecido. Ante él solo se extendía un túnel largo de azulejo blanco y suelo gris, cerrándose hacia la oscuridad.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al fondo del corredor, el primer tubo fluorescente dio un chispazo seco y se apagó.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Luego cayó el siguiente. Y el siguiente. La oscuridad avanzaba hacia él lámpara a lámpara con un golpeteo eléctrico que retumbaba en el techo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Los altavoces empotrados chisporrotearon con un acople agudo. Una voz femenina, plana y metálica, resonó por toda la planta como si hablara desde un pozo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Atención al personal —anunció la megafonía—. El turno de noche ha terminado. El turno de noche ha terminado.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro echó a correr mientras las luces morían detrás de sus talones. Corrió sin mirar atrás, con la linterna rebotando contra los azulejos blancos, ahogado por el olor denso a antiséptico viejo. Cuando el penúltimo fluorescente parpadeó sobre su cabeza, distinguió a la derecha un rótulo verde apagado y una puerta metálica con barra antipánico.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Se lanzó contra el acero con el hombro entero.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0066-061-clara-mira-papel-extraneza.webp\" alt=\"Escena oficial de El compañero del turno anterior — Clara mira papel extraneza\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Clara mira papel extraneza</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La barra cedió con un estruendo. Álvaro bajó las escaleras de emergencia de tres en tres peldaños, sin contar cuántas plantas descendía, hasta empujar la salida al patio exterior justo cuando un cielo gris pálido despuntaba sobre los tejados.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">No durmió ni una hora al llegar a su piso. Se duchó intentando quitarse el frío de los huesos, se puso ropa de calle y a las diez de la mañana volvió al Hospital San Marcos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A plena luz del día el edificio parecía otro lugar. Había médicos cruzando el vestíbulo, familiares con bolsas de fruta y el murmullo habitual de las consultas. Álvaro fue directo al despacho acristalado de administración y llamó con los nudillos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Clara Peñalva, responsable de personal del turno de mañana, levantó la vista de sus carpetas y le indicó que pasara.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Buenos días, Clara —dijo Álvaro apoyándose en el escritorio—. Perdona la molestia fuera de turno, pero necesito comprobar una cosa sobre mi relevo de tarde en el ala vieja. Fermín Morales.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Clara dejó el bolígrafo y frunció el ceño.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Fermín Morales? —repitió abriendo la plantilla en su ordenador—. Aquí solo tenemos dos puestos de vigilancia nocturna y ninguno lleva ese nombre. Además, el ala vieja no tiene turno de tarde desde hace años; solo vigilancia perimetral de noche por el archivo y los cuadros eléctricos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—No puede ser —insistió Álvaro sacando del bolsillo la hoja doblada—. Llevo toda la semana leyendo sus partes de relevo. Me dejó esta nota ayer sobre la mesa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Extendió el papel sobre el escritorio. Clara bajó la vista y luego miró a Álvaro con extrañeza.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Álvaro... esta hoja está en blanco —dijo despacio—. Y lleva el membrete antiguo del hospital, el que dejamos de imprimir hace más de dos décadas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro miró la mesa. El papel seguía arrugado por los pliegues, pero el bolígrafo azul había desaparecido por completo. No quedaba un solo trazo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Se le encogió el estómago. Murmuró una disculpa, recogió la hoja y bajó hasta el archivo histórico del sótano, donde la puerta de malla quedaba abierta por la mañana.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0066-080-ascensor-telefono-primer-turno.webp\" alt=\"Escena oficial de El compañero del turno anterior — Ascensor telefono primer turno\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Ascensor telefono primer turno</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Durante casi una hora revolvió cajas polvorientas de prensa local y partes de hace treinta años. Dentro de una funda de plástico opaco etiquetada con aquel otoño antiguo encontró un recorte de periódico doblado por la mitad.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El titular descolorido hablaba de una búsqueda sin resultados tras la desaparición de un vigilante nocturno durante su primera semana de servicio en la tercera planta del Hospital San Marcos. La fotografía estaba borrosa y la zona del rostro aparecía manchada por la humedad. El texto señalaba que el compañero que debía relevarlo no lo vio salir y que en la garita solo hallaron un termo sin terminar y una hoja arrancada del bloc.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro cerró la carpeta, se la guardó bajo la chaqueta y salió del hospital con la sensación de pisar vidrio fino.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al caer la noche, aunque se había prometido no regresar, sus pies lo llevaron de nuevo a la entrada lateral del ala vieja a las once menos cinco. No sintió que decidiera ir; sintió que la calle entera lo empujaba hacia la garita acristalada.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El vestíbulo estaba otra vez silencioso y frío. La luz verde de los monitores parpadeaba en el cristal.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Sobre el secante de la mesa, sujeta bajo el pisapapeles de vidrio empañado, había una nueva hoja arrancada del bloc antiguo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álvaro se acercó sin encender la lámpara grande. Esta vez la tinta azul seguía allí, fresca, con aquella letra alta e inclinada que ya conocía de memoria.</p>\n<blockquote class=\"my-6 pl-4 border-l-2 border-crimson italic text-text-muted text-base sm:text-lg font-serif\">«Gracias por cubrirme ayer. Esta noche te toca a ti.»</blockquote>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El aire se quedó inmóvil en la garita.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Con las manos heladas, Álvaro sacó la carpeta gris del sótano y la abrió junto a la nota. Detrás del recorte de prensa había un segundo documento que por la mañana no había llegado a desplegar: la copia original del expediente de seguridad y la ficha de personal desaparecido firmada por la dirección hacía treinta años.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Desplegó la cartulina con los dedos rígidos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En la esquina superior derecha había una fotografía de carné en blanco y negro, nítida, grapada sobre el membrete oficial. Era su propio rostro, con la misma camisa gris de uniforme y el mismo gesto serio.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Debajo figuraba su nombre completo, escrito a máquina sin una errata: Álvaro Bermúdez. Estado del servicio: desaparecido en guardia nocturna en la tercera planta. Fecha del último fichaje: exactamente treinta años atrás.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A su espalda, el reloj de pared dio un salto seco al marcar las once en punto.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En el pasillo oscuro del otro lado del cristal sonó el timbre metálico de un ascensor antiguo deteniéndose en la planta baja, y sobre el escritorio el teléfono interno comenzó a emitir un leve zumbido eléctrico, esperando de nuevo las tres de la madrugada. Su primer turno nunca había terminado.</p>",
+    "locucion": {
+      "es_ES": {
+        "voz": "Álvaro (es-ES-AlvaroNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz máster y vídeo"
+      },
+      "es_LAT": {
+        "voz": "Alonso (es-US-AlonsoNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz neutra latinoamericana"
+      },
+      "en_US": {
+        "voz": "Christopher (en-US-ChristopherNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Narración internacional en inglés"
+      },
+      "pt_BR": {
+        "voz": "Antonio (pt-BR-AntonioNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en portugués de Brasil"
+      },
+      "de_DE": {
+        "voz": "Killian (de-DE-KillianNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en alemán de Alemania"
+      }
+    },
+    "estado": "estreno",
+    "publicado": false,
+    "fecha_publicacion": null,
+    "fecha_publicacion_ts": null
+  },
+  {
+    "id": "0065",
+    "slug": "la-noche-del-aviso-rojo",
+    "pagina_url": "relatos/0065-la-noche-del-aviso-rojo.html",
+    "titulo": "La noche del aviso rojo",
+    "sinopsis": "Durante un turno de madrugada en una estación depuradora de aguas residuales, una alarma de caudal en la cámara de bombeo número tres amenaza con dejar fuera de servicio media planta. Mientras el supervisor no responde al teléfono y un compañero entra sin comprobar la atmósfera para desatascar la línea, Mónica Serrano tendrá apenas unos segundos para evitar que un rescate improvisado multiplique las víctimas y descubrir después que el accidente no empezó aquella noche.",
+    "categoria": "suspense",
+    "categoria_nombre": "Suspense",
+    "generos": [
+      "Suspense"
+    ],
+    "palabras": 2324,
+    "lectura_min": 11,
+    "duracion_audio": "14:03",
+    "duracion_segundos": 843.79,
+    "youtube_id": "BH9ffGpIbAI",
+    "youtube_url": "https://www.youtube.com/watch?v=BH9ffGpIbAI",
+    "portada": "assets/images/portadas/0065-la-noche-del-aviso-rojo.webp",
+    "personajes": [
+      {
+        "id": "0065-p1",
+        "nombre": "Mónica Serrano",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0065-personaje-01-monica-serrano-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0065-personaje-01-monica-serrano-cuerpo.webp"
+      },
+      {
+        "id": "0065-p2",
+        "nombre": "Rubén Cuesta",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0065-personaje-02-ruben-cuesta-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0065-personaje-02-ruben-cuesta-cuerpo.webp"
+      },
+      {
+        "id": "0065-p3",
+        "nombre": "Carlos Benítez",
+        "rol": "",
+        "rasgos": "",
+        "motivacion": "",
+        "conflicto": "",
+        "avatar_cabeza": "assets/images/avatars/0065-personaje-03-carlos-benitez-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/0065-personaje-03-carlos-benitez-cuerpo.webp"
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "Alarma roja a las tres y doce",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:00."
+      },
+      {
+        "tiempo": "00:34",
+        "segundos": 34,
+        "titulo": "Riesgo de desbordamiento",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 00:34."
+      },
+      {
+        "tiempo": "01:02",
+        "segundos": 62,
+        "titulo": "Rubén en decantación",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:02."
+      },
+      {
+        "tiempo": "01:29",
+        "segundos": 89,
+        "titulo": "El supervisor no contesta",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 01:29."
+      },
+      {
+        "tiempo": "02:03",
+        "segundos": 123,
+        "titulo": "La pasarela húmeda",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:03."
+      },
+      {
+        "tiempo": "02:31",
+        "segundos": 151,
+        "titulo": "Presión errática en bombeo tres",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:31."
+      },
+      {
+        "tiempo": "02:59",
+        "segundos": 179,
+        "titulo": "El olor extraño que desaparece",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 02:59."
+      },
+      {
+        "tiempo": "03:32",
+        "segundos": 212,
+        "titulo": "El detector sin calibrar",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 03:32."
+      },
+      {
+        "tiempo": "04:08",
+        "segundos": 248,
+        "titulo": "La llegada de Rubén",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:08."
+      },
+      {
+        "tiempo": "04:47",
+        "segundos": 287,
+        "titulo": "Prisas frente a la trampilla",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 04:47."
+      },
+      {
+        "tiempo": "05:15",
+        "segundos": 315,
+        "titulo": "El descenso a la cámara tres",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:15."
+      },
+      {
+        "tiempo": "05:54",
+        "segundos": 354,
+        "titulo": "La frase cortada en seco",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 05:54."
+      },
+      {
+        "tiempo": "06:18",
+        "segundos": 378,
+        "titulo": "El desplome junto a la bomba",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:18."
+      },
+      {
+        "tiempo": "06:51",
+        "segundos": 411,
+        "titulo": "La oleada invisible de gas",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 06:51."
+      },
+      {
+        "tiempo": "07:25",
+        "segundos": 445,
+        "titulo": "Salir al aire y pedir auxilio",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:25."
+      },
+      {
+        "tiempo": "07:50",
+        "segundos": 470,
+        "titulo": "Alerta general por radio",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 07:50."
+      },
+      {
+        "tiempo": "08:31",
+        "segundos": 511,
+        "titulo": "Frenar a Álex en el umbral",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 08:31."
+      },
+      {
+        "tiempo": "09:04",
+        "segundos": 544,
+        "titulo": "Despejar el acceso a bomberos",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:04."
+      },
+      {
+        "tiempo": "09:38",
+        "segundos": 578,
+        "titulo": "Rescate con equipo autónomo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 09:38."
+      },
+      {
+        "tiempo": "10:16",
+        "segundos": 616,
+        "titulo": "Rubén sale inconsciente",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:16."
+      },
+      {
+        "tiempo": "10:50",
+        "segundos": 650,
+        "titulo": "Sulfuro de hidrógeno letal",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 10:50."
+      },
+      {
+        "tiempo": "11:26",
+        "segundos": 686,
+        "titulo": "Cinco días en el hospital",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 11:26."
+      },
+      {
+        "tiempo": "11:59",
+        "segundos": 719,
+        "titulo": "La investigación formal",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 11:59."
+      },
+      {
+        "tiempo": "12:35",
+        "segundos": 755,
+        "titulo": "El registro del detector fijo",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 12:35."
+      },
+      {
+        "tiempo": "13:05",
+        "segundos": 785,
+        "titulo": "La firma digital de Carlos Benítez",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:05."
+      },
+      {
+        "tiempo": "13:39",
+        "segundos": 819,
+        "titulo": "Cuatro días antes del accidente",
+        "resumen": "Acontecimientos del capítulo correspondientes al bloque de 13:39."
+      }
+    ],
+    "escenas_ilustraciones": [
+      {
+        "src": "assets/images/escenas/0065-001-sala-control-indicador-rojo.webp",
+        "caption": "Ilustración de escena: Sala control indicador rojo",
+        "alt": "Escena oficial de La noche del aviso rojo — Sala control indicador rojo"
+      },
+      {
+        "src": "assets/images/escenas/0065-022-monica-sospecha-fallo-sensor.webp",
+        "caption": "Ilustración de escena: Monica sospecha fallo sensor",
+        "alt": "Escena oficial de La noche del aviso rojo — Monica sospecha fallo sensor"
+      },
+      {
+        "src": "assets/images/escenas/0065-044-vertigo-brutal-rodillas-flojas.webp",
+        "caption": "Ilustración de escena: Vertigo brutal rodillas flojas",
+        "alt": "Escena oficial de La noche del aviso rojo — Vertigo brutal rodillas flojas"
+      },
+      {
+        "src": "assets/images/escenas/0065-065-ambulancia-estabilizacion-hospital.webp",
+        "caption": "Ilustración de escena: Ambulancia estabilizacion hospital",
+        "alt": "Escena oficial de La noche del aviso rojo — Ambulancia estabilizacion hospital"
+      },
+      {
+        "src": "assets/images/escenas/0065-086-detector-apagado-plena-luz-dia.webp",
+        "caption": "Ilustración de escena: Detector apagado plena luz dia",
+        "alt": "Escena oficial de La noche del aviso rojo — Detector apagado plena luz dia"
+      }
+    ],
+    "relato_raw": "El zumbido continuo de las soplantes llenaba la sala de control como un rumor de lluvia lejana cuando el indicador de la estación de bombeo número tres cambió de ámbar a rojo fijo. Eran las tres y doce de la madrugada. Mónica Serrano apartó la taza de café templado del borde de la mesa y acercó la silla al monitor principal.\n\nLa gráfica de caudal mostraba una caída brusca en la línea de salida mientras el nivel del pozo de entrada subía centímetro a centímetro. Si la cámara seguía reteniendo agua a ese ritmo, en menos de veinte minutos saltaría el rebosadero de emergencia y tendrían que aislar todo el módulo sur de la depuradora.\n\nMónica pulsó el botón de la radio portátil sujeta a la solapa de su chaqueta reflectante.\n\n—Rubén, ¿me copias? —preguntó con voz clara—. Me acaba de entrar un aviso rojo en bombeo tres. El caudal ha caído a la mitad y el nivel está subiendo rápido.\n\nEl aparato devolvió un chasquido metálico acompañado del golpe lejano de una llave sobre acero.\n\n—Te copio mal, Mónica —respondió Rubén Cuesta con la respiración entrecortada—. Estoy en la nave de decantación cambiando una correa del rascador. Dame diez minutos que acabe de tensar esto y subo para allá.\n\n—De acuerdo, aviso a Carlos por si tenemos que derivar a la balsa de tormentas —dijo ella.\n\nMarcó en el teléfono de mesa el móvil de guardia del supervisor de operaciones. Ocho tonos largos se perdieron en la línea antes de que saltara el buzón de voz. Colgó, volvió a marcar y recibió el mismo silencio. Carlos Benítez nunca dejaba el teléfono lejos durante los turnos de mañana, cuando pasaban las auditorías de producción, pero a las tres de la madrugada rara vez contestaba al primer intento.\n\nMónica anotó la hora exacta en el libro de relevo, cogió la linterna frontal y el casco blanco de la percha y salió al patio exterior de la planta.\n\n* * *\n\nLa madrugada tenía esa humedad densa y fría que se pegaba a las barandillas galvanizadas. Bajo los focos de sodio, los decantadores circulares reflejaban un brillo aceitoso y el vapor templado subía desde las canaletas abiertas. Mónica caminó con paso firme por la pasarela elevada hasta el edificio anexo de la estación de bombeo tres.\n\nLa luz rotativa de la baliza exterior giraba sobre la puerta metálica tiñendo de rojo intermitente el hormigón mojado. Antes de abrir nada, Mónica se detuvo junto a la arqueta de ventilación y observó el panel lateral. La lectura de presión de la bomba principal oscilaba de forma errática, como si la turbina estuviera girando en vacío o una válvula de retención se hubiera quedado medio cerrada.\n\nCaminó unos pasos hasta la cámara de mantenimiento subterránea situada a un costado de la nave. La rejilla superior estaba entreabierta con el pasador puesto desde la revisión de la tarde. Al acercarse a la barandilla exterior para enfocar la escalera metálica con su linterna, un olor extraño le golpeó la nariz.\n\nNo era el hedor habitual a lodo húmedo de la depuradora. Tenía un punto acre, picante y casi dulzón que le hizo arrugar el gesto. Dos segundos después, de manera inquietante, dejó de notarlo por completo, como si el aire de la noche se hubiera limpiado de golpe.\n\nEn ese mismo instante la sirena breve del cuadro eléctrico volvió a pitar dos veces y la luz roja quedó fija otra vez.\n\n«Puede que el sensor de nivel esté dando una lectura falsa por humedad», pensó Mónica frunciendo el ceño. Recordaba que la semana anterior el detector de la cámara tres ya había dado un par de pitidos sueltos durante el cambio de turno y nadie había venido a calibrarlo.\n\nSe inclinó ligeramente sobre la barandilla sin cruzar el umbral, enfocando el haz blanco hacia el fondo del recinto, unos tres metros por debajo del suelo. La plataforma de rejilla estaba húmeda, pero no había agua acumulada sobre ella. Solo se veía el cuerpo azul de la bomba principal y el volante rojo de la válvula de purga.\n\n* * *\n\nUnos pasos pesados resonaron sobre la chapa metálica de la pasarela. Rubén Cuesta apareció bajo el foco con su mono azul oscuro manchado de grasa, el casco echado hacia atrás y la caja de herramientas colgando de la mano derecha.\n\n—¿Qué pasa aquí? ¿Otra vez dando guerra el cuadro de la tres? —preguntó sin detenerse del todo.\n\n—El caudal no sale y la baliza sigue en rojo —explicó Mónica señalando el panel—. Carlos no coge el teléfono. Antes de bajar a tocar nada, vamos a traer el medidor portátil de gases de control. Aquí arriba me ha dado un olor raro hace un momento.\n\nRubén hizo un gesto displicente con la mano libre mientras dejaba la caja de herramientas junto a la boca de la cámara.\n\n—Olor raro hay siempre en esta esquina cuando cambia el viento, Mónica —replicó abriendo del todo la trampilla abatible—. Si esperamos a que baje la presión del colector y nos ponemos con papeleos, se nos inunda la arqueta en diez minutos y mañana nos cae la bronca del siglo. Bajo un segundo, purgo la válvula y miro si está pillada la boya.\n\n—Rubén, espera, no sabemos cómo está el aire ahí abajo —insistió Mónica dando un paso hacia él—. El detector fijo de la pared ni siquiera tiene el piloto verde encendido.\n\n—Porque lleva fundido desde el lunes, mujer —soltó él ya con la bota derecha apoyada en el primer peldaño de la escalera vertical—. Son treinta segundos. Quédate arriba con la linterna apuntando al manómetro.\n\nAntes de que Mónica pudiera sujetarle el brazo, Rubén descendió con soltura los ocho peldaños de acero hasta la plataforma inferior. Agarró la llave inglesa del cinturón y se agachó junto a la válvula de purga.\n\n—La boya está bien —llegó su voz amortiguada desde el foso—. Es la válvula, que se ha quedado medio trabada por...\n\nLa frase quedó cortada en seco.\n\nMónica oyó el golpe metálico de la llave inglesa rebotando sobre la rejilla del fondo.\n\n—¿Rubén? —llamó inclinando el torso sobre la barandilla—. ¡Rubén, contesta!\n\nAl mover el haz de la linterna hacia la esquina de la bomba, vio a su compañero apoyado de rodillas contra la tubería, con una mano agarrándose la garganta y la otra buscando sin fuerza el primer peldaño. Un segundo después, sus hombros cedieron y cayó de costado contra la chapa húmeda sin emitir ningún sonido.\n\n* * *\n\nEl corazón le dio un vuelco en el pecho. Sin pensarlo del todo, Mónica soltó la barandilla, puso las botas en la escalera y bajó dos peldaños gritando el nombre de Rubén.\n\n—¡Rubén! ¡Aguanta, ya voy!\n\nNo llegó al cuarto escalón. Al tomar aire con fuerza para bajar más deprisa, una oleada invisible y pesada le entró en los pulmones. No olía a nada, pero sintió de inmediato un pinchazo seco detrás de los ojos y un vértigo brutal que le aflojó las rodillas. Las paredes de hormigón parecieron inclinarse hacia un lado y el haz de su linterna bailó contra el suelo.\n\n«Gas», pensó en un destello lúcido mientras el aire le fallaba en la garganta. «Si bajo dos metros más, no salgo ninguno de los dos.»\n\nCon las manos temblando y la vista nublada por puntos oscuros, se aferró a los barrotes fríos con toda la fuerza que le quedaba y trepó hacia arriba los dos peldaños que había bajado. Al sacar la cabeza al aire abierto de la pasarela, se dejó caer de rodillas junto a la barandilla tosiendo con violencia hasta recuperar el aliento.\n\nAún mareada, se arrancó la radio del pecho y pulsó el botón rojo de prioridad general.\n\n—¡Emergencia en estación de bombeo tres! —gritó con la voz rasgada—. ¡Repito, emergencia médica y atmósfera tóxica en cámara tres! Rubén se ha desplomado dentro. ¡Llamad al ciento doce y a bomberos con equipo autónomo ahora mismo!\n\nDesde el edificio principal se oyó abrirse una puerta de golpe. A los veinte segundos apareció corriendo por la pasarela Álex, el operario joven que cubría el apoyo de laboratorio esa madrugada, con la linterna en la mano y el rostro desencajado.\n\n—¿Dónde está Rubén? ¿En el foso? —jadeó llegando a toda velocidad hacia la trampilla abierta—. ¡Voy a sacarlo!\n\nMónica se levantó como pudo, se cruzó delante de la boca de acceso y le plantó las dos palmas contra el pecho para frenarlo en seco.\n\n—¡Ni se te ocurra bajar! —le gritó con toda la fuerza que le quedaba en la garganta—. ¡Atrás, Álex! ¡No huele a nada, pero te tumba en diez segundos! Yo he bajado dos peldaños y casi me quedo allí.\n\nÁlex se detuvo respirando con fuerza, mirando primero el cuerpo inmóvil de Rubén en el fondo de la cámara y luego los ojos enrojecidos y el temblor de las manos de Mónica.\n\n—Pero está sin moverse ahí abajo —balbuceó él—. Si aguanto la respiración...\n\n—¡No vas a aguantar nada! —cortó Mónica tirando de su chaqueta para apartarlo dos metros de la boca de la arqueta—. Si bajas tú, sacarán dos cuerpos en vez de uno. Abre el portón principal a los bomberos y despeja el acceso. ¡Ya!\n\nÁlex dudó apenas un segundo, asintió con la mandíbula apretada y echó a correr hacia la barrera de entrada mientras las primeras sirenas empezaban a escucharse lejos, cruzando el polígono desierto.\n\n* * *\n\nSeis minutos después, los focos azules de dos vehículos de bomberos y una ambulancia de soporte vital avanzado iluminaron el patio entero de la depuradora. Ninguno de los rescatadores se acercó a la cámara sin ajustar primero las máscaras completas y abrir las válvulas de sus botellas de aire comprimido.\n\nMónica permaneció junto a la barandilla exterior, envuelta en una manta térmica que le habían echado los sanitarios mientras le ponían oxígeno en gafas nasales para despejarle el mareo. Desde allí observó en silencio cómo montaban el trípode de rescate sobre la trampilla, bajaban a dos bomberos con arnés y extraían a Rubén en menos de cuatro minutos.\n\nEl técnico salió inconsciente, con el rostro pálido y la respiración muy superficial, pero con pulso. Los sanitarios lo estabilizaron sobre la camilla a pocos metros de la nave y lo subieron de inmediato a la ambulancia camino del hospital comarcal.\n\nCuando el vehículo sanitario salió por el portón, el cabo de bomberos se acercó al borde de la cámara con un explosímetro multigas calibrado atado a una pértiga larga. En cuanto la sonda descendió metro y medio por debajo de la rejilla, el aparato empezó a pitar con una cadencia frenética y la pantalla se tiñó de alerta roja.\n\n—Sulfuro de hidrógeno muy por encima del límite letal y oxígeno desplomado —informó el cabo anotando las cifras en su tablilla mientras miraba a Mónica—. Por encima de cierta concentración te anula el olfato al segundo y te deja sin conocimiento en dos respiraciones. Hiciste bien en no dejar bajar a tu compañero. Si entras a por él sin equipo, ahora estaríamos hablando de otra cosa.\n\nA las cinco de la madrugada apareció por fin Carlos Benítez con el abrigo mal abrochado y el rostro serio, preguntando primero si la línea sur había llegado a desbordarse y después en qué hospital habían ingresado a Rubén.\n\n* * *\n\nRubén Cuesta pasó cinco días ingresado en observación hospitalaria por intoxicación aguda y edema pulmonar leve, pero logró recuperarse por completo. Antes incluso de que recibiera el alta, la inspección de prevención de riesgos y la dirección técnica abrieron una investigación formal en la sala de reuniones de la depuradora.\n\nMónica acudió por la mañana tras dos días de descanso médico. Sobre la mesa larga había planos de la estación de bombeo tres, el informe de mediciones de los bomberos y las declaraciones de los tres turnos de la planta.\n\n—El problema no ha sido solo el fallo de la válvula —resumió la técnica de prevención pasando las hojas delante de la dirección y de Carlos Benítez—. En las entrevistas queda claro que ningún operario del turno de noche sabía con certeza quién debía firmar el permiso de entrada en espacio confinado cuando el supervisor no contesta, ni qué protocolo aplicar ante una alarma de caudal en la cámara tres.\n\n—Siempre hemos trabajado con sentido común —intervino Carlos Benítez apoyando los codos en la mesa—. Si un sensor falla de madrugada y no se purga rápido, la planta entera puede sufrir una sanción ambiental por vertido.\n\n—Precisamente del sensor quería hablar —dijo la inspectora girando el portátil hacia el centro de la mesa.\n\nEn la pantalla aparecía el registro interno de mantenimiento preventivo y avisos automáticos de la estación de bombeo tres. Mónica inclinó la cabeza para mirar las fechas.\n\nEl detector fijo de sulfuro de hidrógeno instalado junto a la escalera de la cámara había enviado su primer aviso de fallo de calibración y célula agotada cuatro días antes del accidente, a las once de la mañana de un martes.\n\nLa inspectora bajó la barra de desplazamiento una línea más. Debajo de la alerta técnica figuraba el estado cambiado manualmente a «aplazado hasta parada programada» con el comentario: «No detener bombeo tres durante semana de caudal punta».\n\nAl final de la fila estaba el usuario y la firma digital de autorización: Carlos Benítez.\n\nLa sala se quedó en un silencio espeso en el que solo se oía el zumbido remoto de las bombas al otro lado de los cristales. Carlos no apartó la vista de la mesa y nadie pronunció una sola palabra durante varios segundos.\n\nMónica observó aquella fecha en la pantalla y recordó el piloto apagado en la pared de hormigón de la cámara tres. El accidente no había comenzado a las tres y veinte de la madrugada cuando Rubén puso la bota en el primer peldaño. Había empezado cuatro días antes, a plena luz del día, en el instante exacto en que alguien decidió que ahorrar una parada técnica valía más que el aire que respiraba el turno de noche.",
+    "relato_html": "<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El zumbido continuo de las soplantes llenaba la sala de control como un rumor de lluvia lejana cuando el indicador de la estación de bombeo número tres cambió de ámbar a rojo fijo. Eran las tres y doce de la madrugada. Mónica Serrano apartó la taza de café templado del borde de la mesa y acercó la silla al monitor principal.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La gráfica de caudal mostraba una caída brusca en la línea de salida mientras el nivel del pozo de entrada subía centímetro a centímetro. Si la cámara seguía reteniendo agua a ese ritmo, en menos de veinte minutos saltaría el rebosadero de emergencia y tendrían que aislar todo el módulo sur de la depuradora.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica pulsó el botón de la radio portátil sujeta a la solapa de su chaqueta reflectante.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Rubén, ¿me copias? —preguntó con voz clara—. Me acaba de entrar un aviso rojo en bombeo tres. El caudal ha caído a la mitad y el nivel está subiendo rápido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El aparato devolvió un chasquido metálico acompañado del golpe lejano de una llave sobre acero.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Te copio mal, Mónica —respondió Rubén Cuesta con la respiración entrecortada—. Estoy en la nave de decantación cambiando una correa del rascador. Dame diez minutos que acabe de tensar esto y subo para allá.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—De acuerdo, aviso a Carlos por si tenemos que derivar a la balsa de tormentas —dijo ella.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Marcó en el teléfono de mesa el móvil de guardia del supervisor de operaciones. Ocho tonos largos se perdieron en la línea antes de que saltara el buzón de voz. Colgó, volvió a marcar y recibió el mismo silencio. Carlos Benítez nunca dejaba el teléfono lejos durante los turnos de mañana, cuando pasaban las auditorías de producción, pero a las tres de la madrugada rara vez contestaba al primer intento.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica anotó la hora exacta en el libro de relevo, cogió la linterna frontal y el casco blanco de la percha y salió al patio exterior de la planta.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La madrugada tenía esa humedad densa y fría que se pegaba a las barandillas galvanizadas. Bajo los focos de sodio, los decantadores circulares reflejaban un brillo aceitoso y el vapor templado subía desde las canaletas abiertas. Mónica caminó con paso firme por la pasarela elevada hasta el edificio anexo de la estación de bombeo tres.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0065-001-sala-control-indicador-rojo.webp\" alt=\"Escena oficial de La noche del aviso rojo — Sala control indicador rojo\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Sala control indicador rojo</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La luz rotativa de la baliza exterior giraba sobre la puerta metálica tiñendo de rojo intermitente el hormigón mojado. Antes de abrir nada, Mónica se detuvo junto a la arqueta de ventilación y observó el panel lateral. La lectura de presión de la bomba principal oscilaba de forma errática, como si la turbina estuviera girando en vacío o una válvula de retención se hubiera quedado medio cerrada.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Caminó unos pasos hasta la cámara de mantenimiento subterránea situada a un costado de la nave. La rejilla superior estaba entreabierta con el pasador puesto desde la revisión de la tarde. Al acercarse a la barandilla exterior para enfocar la escalera metálica con su linterna, un olor extraño le golpeó la nariz.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">No era el hedor habitual a lodo húmedo de la depuradora. Tenía un punto acre, picante y casi dulzón que le hizo arrugar el gesto. Dos segundos después, de manera inquietante, dejó de notarlo por completo, como si el aire de la noche se hubiera limpiado de golpe.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En ese mismo instante la sirena breve del cuadro eléctrico volvió a pitar dos veces y la luz roja quedó fija otra vez.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">«Puede que el sensor de nivel esté dando una lectura falsa por humedad», pensó Mónica frunciendo el ceño. Recordaba que la semana anterior el detector de la cámara tres ya había dado un par de pitidos sueltos durante el cambio de turno y nadie había venido a calibrarlo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Se inclinó ligeramente sobre la barandilla sin cruzar el umbral, enfocando el haz blanco hacia el fondo del recinto, unos tres metros por debajo del suelo. La plataforma de rejilla estaba húmeda, pero no había agua acumulada sobre ella. Solo se veía el cuerpo azul de la bomba principal y el volante rojo de la válvula de purga.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Unos pasos pesados resonaron sobre la chapa metálica de la pasarela. Rubén Cuesta apareció bajo el foco con su mono azul oscuro manchado de grasa, el casco echado hacia atrás y la caja de herramientas colgando de la mano derecha.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Qué pasa aquí? ¿Otra vez dando guerra el cuadro de la tres? —preguntó sin detenerse del todo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—El caudal no sale y la baliza sigue en rojo —explicó Mónica señalando el panel—. Carlos no coge el teléfono. Antes de bajar a tocar nada, vamos a traer el medidor portátil de gases de control. Aquí arriba me ha dado un olor raro hace un momento.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén hizo un gesto displicente con la mano libre mientras dejaba la caja de herramientas junto a la boca de la cámara.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0065-022-monica-sospecha-fallo-sensor.webp\" alt=\"Escena oficial de La noche del aviso rojo — Monica sospecha fallo sensor\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Monica sospecha fallo sensor</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Olor raro hay siempre en esta esquina cuando cambia el viento, Mónica —replicó abriendo del todo la trampilla abatible—. Si esperamos a que baje la presión del colector y nos ponemos con papeleos, se nos inunda la arqueta en diez minutos y mañana nos cae la bronca del siglo. Bajo un segundo, purgo la válvula y miro si está pillada la boya.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Rubén, espera, no sabemos cómo está el aire ahí abajo —insistió Mónica dando un paso hacia él—. El detector fijo de la pared ni siquiera tiene el piloto verde encendido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Porque lleva fundido desde el lunes, mujer —soltó él ya con la bota derecha apoyada en el primer peldaño de la escalera vertical—. Son treinta segundos. Quédate arriba con la linterna apuntando al manómetro.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Antes de que Mónica pudiera sujetarle el brazo, Rubén descendió con soltura los ocho peldaños de acero hasta la plataforma inferior. Agarró la llave inglesa del cinturón y se agachó junto a la válvula de purga.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—La boya está bien —llegó su voz amortiguada desde el foso—. Es la válvula, que se ha quedado medio trabada por...</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La frase quedó cortada en seco.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica oyó el golpe metálico de la llave inglesa rebotando sobre la rejilla del fondo.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Rubén? —llamó inclinando el torso sobre la barandilla—. ¡Rubén, contesta!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al mover el haz de la linterna hacia la esquina de la bomba, vio a su compañero apoyado de rodillas contra la tubería, con una mano agarrándose la garganta y la otra buscando sin fuerza el primer peldaño. Un segundo después, sus hombros cedieron y cayó de costado contra la chapa húmeda sin emitir ningún sonido.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El corazón le dio un vuelco en el pecho. Sin pensarlo del todo, Mónica soltó la barandilla, puso las botas en la escalera y bajó dos peldaños gritando el nombre de Rubén.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0065-044-vertigo-brutal-rodillas-flojas.webp\" alt=\"Escena oficial de La noche del aviso rojo — Vertigo brutal rodillas flojas\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Vertigo brutal rodillas flojas</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Rubén! ¡Aguanta, ya voy!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">No llegó al cuarto escalón. Al tomar aire con fuerza para bajar más deprisa, una oleada invisible y pesada le entró en los pulmones. No olía a nada, pero sintió de inmediato un pinchazo seco detrás de los ojos y un vértigo brutal que le aflojó las rodillas. Las paredes de hormigón parecieron inclinarse hacia un lado y el haz de su linterna bailó contra el suelo.</p>\n<blockquote class=\"my-6 pl-4 border-l-2 border-crimson italic text-text-muted text-base sm:text-lg font-serif\">«Gas», pensó en un destello lúcido mientras el aire le fallaba en la garganta. «Si bajo dos metros más, no salgo ninguno de los dos.»</blockquote>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Con las manos temblando y la vista nublada por puntos oscuros, se aferró a los barrotes fríos con toda la fuerza que le quedaba y trepó hacia arriba los dos peldaños que había bajado. Al sacar la cabeza al aire abierto de la pasarela, se dejó caer de rodillas junto a la barandilla tosiendo con violencia hasta recuperar el aliento.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Aún mareada, se arrancó la radio del pecho y pulsó el botón rojo de prioridad general.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Emergencia en estación de bombeo tres! —gritó con la voz rasgada—. ¡Repito, emergencia médica y atmósfera tóxica en cámara tres! Rubén se ha desplomado dentro. ¡Llamad al ciento doce y a bomberos con equipo autónomo ahora mismo!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Desde el edificio principal se oyó abrirse una puerta de golpe. A los veinte segundos apareció corriendo por la pasarela Álex, el operario joven que cubría el apoyo de laboratorio esa madrugada, con la linterna en la mano y el rostro desencajado.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¿Dónde está Rubén? ¿En el foso? —jadeó llegando a toda velocidad hacia la trampilla abierta—. ¡Voy a sacarlo!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica se levantó como pudo, se cruzó delante de la boca de acceso y le plantó las dos palmas contra el pecho para frenarlo en seco.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡Ni se te ocurra bajar! —le gritó con toda la fuerza que le quedaba en la garganta—. ¡Atrás, Álex! ¡No huele a nada, pero te tumba en diez segundos! Yo he bajado dos peldaños y casi me quedo allí.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álex se detuvo respirando con fuerza, mirando primero el cuerpo inmóvil de Rubén en el fondo de la cámara y luego los ojos enrojecidos y el temblor de las manos de Mónica.</p>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0065-065-ambulancia-estabilizacion-hospital.webp\" alt=\"Escena oficial de La noche del aviso rojo — Ambulancia estabilizacion hospital\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Ambulancia estabilizacion hospital</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Pero está sin moverse ahí abajo —balbuceó él—. Si aguanto la respiración...</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—¡No vas a aguantar nada! —cortó Mónica tirando de su chaqueta para apartarlo dos metros de la boca de la arqueta—. Si bajas tú, sacarán dos cuerpos en vez de uno. Abre el portón principal a los bomberos y despeja el acceso. ¡Ya!</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Álex dudó apenas un segundo, asintió con la mandíbula apretada y echó a correr hacia la barrera de entrada mientras las primeras sirenas empezaban a escucharse lejos, cruzando el polígono desierto.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Seis minutos después, los focos azules de dos vehículos de bomberos y una ambulancia de soporte vital avanzado iluminaron el patio entero de la depuradora. Ninguno de los rescatadores se acercó a la cámara sin ajustar primero las máscaras completas y abrir las válvulas de sus botellas de aire comprimido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica permaneció junto a la barandilla exterior, envuelta en una manta térmica que le habían echado los sanitarios mientras le ponían oxígeno en gafas nasales para despejarle el mareo. Desde allí observó en silencio cómo montaban el trípode de rescate sobre la trampilla, bajaban a dos bomberos con arnés y extraían a Rubén en menos de cuatro minutos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El técnico salió inconsciente, con el rostro pálido y la respiración muy superficial, pero con pulso. Los sanitarios lo estabilizaron sobre la camilla a pocos metros de la nave y lo subieron de inmediato a la ambulancia camino del hospital comarcal.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Cuando el vehículo sanitario salió por el portón, el cabo de bomberos se acercó al borde de la cámara con un explosímetro multigas calibrado atado a una pértiga larga. En cuanto la sonda descendió metro y medio por debajo de la rejilla, el aparato empezó a pitar con una cadencia frenética y la pantalla se tiñó de alerta roja.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Sulfuro de hidrógeno muy por encima del límite letal y oxígeno desplomado —informó el cabo anotando las cifras en su tablilla mientras miraba a Mónica—. Por encima de cierta concentración te anula el olfato al segundo y te deja sin conocimiento en dos respiraciones. Hiciste bien en no dejar bajar a tu compañero. Si entras a por él sin equipo, ahora estaríamos hablando de otra cosa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">A las cinco de la madrugada apareció por fin Carlos Benítez con el abrigo mal abrochado y el rostro serio, preguntando primero si la línea sur había llegado a desbordarse y después en qué hospital habían ingresado a Rubén.</p>\n<div class=\"scene-divider my-10 text-center text-damask-light font-serif tracking-widest text-xl font-bold select-none\">* * *</div>\n\n            <figure class=\"my-10 rounded-xl overflow-hidden bg-obsidian-card border border-border-subtle shadow-xl group\">\n              <div class=\"relative aspect-video bg-black overflow-hidden\">\n                <img src=\"../assets/images/escenas/0065-086-detector-apagado-plena-luz-dia.webp\" alt=\"Escena oficial de La noche del aviso rojo — Detector apagado plena luz dia\" width=\"1280\" height=\"720\" loading=\"lazy\" class=\"w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500\">\n                <div class=\"absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 pointer-events-none\"></div>\n              </div>\n              <figcaption class=\"p-3.5 text-xs text-text-muted italic border-t border-border-subtle flex items-center justify-between\">\n                <span>Ilustración de escena: Detector apagado plena luz dia</span>\n                <span class=\"text-[10px] text-damask-light font-mono not-italic uppercase tracking-wider\">Escena Oficial</span>\n              </figcaption>\n            </figure>\n            \n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Rubén Cuesta pasó cinco días ingresado en observación hospitalaria por intoxicación aguda y edema pulmonar leve, pero logró recuperarse por completo. Antes incluso de que recibiera el alta, la inspección de prevención de riesgos y la dirección técnica abrieron una investigación formal en la sala de reuniones de la depuradora.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica acudió por la mañana tras dos días de descanso médico. Sobre la mesa larga había planos de la estación de bombeo tres, el informe de mediciones de los bomberos y las declaraciones de los tres turnos de la planta.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—El problema no ha sido solo el fallo de la válvula —resumió la técnica de prevención pasando las hojas delante de la dirección y de Carlos Benítez—. En las entrevistas queda claro que ningún operario del turno de noche sabía con certeza quién debía firmar el permiso de entrada en espacio confinado cuando el supervisor no contesta, ni qué protocolo aplicar ante una alarma de caudal en la cámara tres.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Siempre hemos trabajado con sentido común —intervino Carlos Benítez apoyando los codos en la mesa—. Si un sensor falla de madrugada y no se purga rápido, la planta entera puede sufrir una sanción ambiental por vertido.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg pl-3 border-l-2 border-damask/40 font-serif\">—Precisamente del sensor quería hablar —dijo la inspectora girando el portátil hacia el centro de la mesa.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">En la pantalla aparecía el registro interno de mantenimiento preventivo y avisos automáticos de la estación de bombeo tres. Mónica inclinó la cabeza para mirar las fechas.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">El detector fijo de sulfuro de hidrógeno instalado junto a la escalera de la cámara había enviado su primer aviso de fallo de calibración y célula agotada cuatro días antes del accidente, a las once de la mañana de un martes.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La inspectora bajó la barra de desplazamiento una línea más. Debajo de la alerta técnica figuraba el estado cambiado manualmente a «aplazado hasta parada programada» con el comentario: «No detener bombeo tres durante semana de caudal punta».</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Al final de la fila estaba el usuario y la firma digital de autorización: Carlos Benítez.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">La sala se quedó en un silencio espeso en el que solo se oía el zumbido remoto de las bombas al otro lado de los cristales. Carlos no apartó la vista de la mesa y nadie pronunció una sola palabra durante varios segundos.</p>\n<p class=\"mb-6 leading-relaxed text-text-main text-base sm:text-lg font-serif\">Mónica observó aquella fecha en la pantalla y recordó el piloto apagado en la pared de hormigón de la cámara tres. El accidente no había comenzado a las tres y veinte de la madrugada cuando Rubén puso la bota en el primer peldaño. Había empezado cuatro días antes, a plena luz del día, en el instante exacto en que alguien decidió que ahorrar una parada técnica valía más que el aire que respiraba el turno de noche.</p>",
+    "locucion": {
+      "es_ES": {
+        "voz": "Álvaro (es-ES-AlvaroNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz máster y vídeo"
+      },
+      "es_LAT": {
+        "voz": "Alonso (es-US-AlonsoNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Voz neutra latinoamericana"
+      },
+      "en_US": {
+        "voz": "Christopher (en-US-ChristopherNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Narración internacional en inglés"
+      },
+      "pt_BR": {
+        "voz": "Antonio (pt-BR-AntonioNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en portugués de Brasil"
+      },
+      "de_DE": {
+        "voz": "Killian (de-DE-KillianNeural)",
+        "calidad": "192 kbps, 48 kHz",
+        "rol": "Locución en alemán de Alemania"
+      }
+    },
+    "estado": "estreno",
+    "publicado": false,
+    "fecha_publicacion": null,
+    "fecha_publicacion_ts": null
+  },
+  {
     "id": "0064",
     "slug": "el-huesped-de-la-habitacion-208",
     "pagina_url": "relatos/0064-el-huesped-de-la-habitacion-208.html",
