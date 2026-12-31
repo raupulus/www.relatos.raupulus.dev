@@ -1,5 +1,94 @@
 [
   {
+    "id": "M0030",
+    "slug": "kimpa-vita",
+    "nombre": "Kimpa Vita",
+    "epiteto": "La Profetisa de Mbanza Kongo y Llama del Antonianismo",
+    "titulo_completo": "Kimpa Vita: La Profetisa de Mbanza Kongo y Llama del Antonianismo ⚡ Dioses y Espíritus (Mitología Kongo)",
+    "region": "africa",
+    "region_nombre": "África",
+    "tradicion": "bantu-kongo",
+    "tradicion_nombre": "Mitología Bantú y Kongo",
+    "grupo": "dioses",
+    "grupo_nombre": "Dioses y Espíritus",
+    "estado": "estreno",
+    "publicado": false,
+    "palabras": 836,
+    "duracion_video": "05:40",
+    "duracion_audio": "05:40",
+    "duracion_short": "00:50",
+    "sinopsis": "A finales del siglo XVII, cuando el antiguo Reino de Kongo se desangraba entre guerras civiles y ruinas, se alzó Dona Beatriz Kimpa Vita: una joven profetisa histórica que en 1704 fundó el movimiento antonianista para restaurar Mbanza Kongo y unir a su pueblo. Condenada por herejía y quemada viva en 1706 con apenas veintidós años, se convirtió en símbolo eterno de dignidad y resistencia africana.",
+    "youtube_id": "bJzQxfX4VfQ",
+    "youtube_short_id": "NMBpL1rpY60",
+    "youtube_watch_url": "https://www.youtube.com/watch?v=bJzQxfX4VfQ",
+    "youtube_short_url": "https://www.youtube.com/shorts/NMBpL1rpY60",
+    "portada": "assets/images/portadas/M0030-kimpa-vita.webp",
+    "pagina_url": "mitologia/M0030-kimpa-vita.html",
+    "personajes": [
+      {
+        "nombre": "Kimpa Vita (Dona Beatriz, Profetisa del Antonianismo)",
+        "rol": "Profetisa Histórica Kongo y Fundadora del Movimiento Antonianista",
+        "rasgos": "Joven noble kongo de veintidós años de mirada serena y resuelta, trenzas oscuras coronadas por una diadema de hierbas secas y rafia, vestida con túnica ceremonial kongo índigo y ocre y manto grueso de rafia tejida, portando un crucifijo antoniano de madera con bandas de latón y una lámpara de aceite.",
+        "avatar_cabeza": "assets/images/avatars/personaje-01-kimpa-vita-cabeza.webp",
+        "avatar_cuerpo": "assets/images/avatars/personaje-01-kimpa-vita-cuerpo.webp"
+      }
+    ],
+    "escenas_clave": [
+      {
+        "archivo": "assets/images/escenas/M0030-001-kimpa-vita-profetisa-mbanza-kongo.webp",
+        "pie": "Kimpa Vita ante las ruinas de Mbanza Kongo sosteniendo su cruz de madera kongo y su lámpara de aceite."
+      },
+      {
+        "archivo": "assets/images/escenas/M0030-011-dignidad-kongo-y-santos-africanos.webp",
+        "pie": "La joven profetisa predicando que la dignidad de su pueblo y su fe pertenecían a su propia tierra."
+      },
+      {
+        "archivo": "assets/images/escenas/M0030-014-tormenta-politica-y-grieta-fe.webp",
+        "pie": "La tormenta política y religiosa que se desató cuando su mensaje desafió a reyes y misioneros."
+      },
+      {
+        "archivo": "assets/images/escenas/M0030-024-dos-julio-1706-condena-hoguera.webp",
+        "pie": "El dos de julio de 1706, con apenas veintidós años, Kimpa Vita afrontó con serenidad su martirio."
+      },
+      {
+        "archivo": "assets/images/escenas/M0030-030-llama-indomable-memoria-africa-central.webp",
+        "pie": "La llama indomable de Kimpa Vita iluminando todavía la memoria viva y la dignidad de África central."
+      }
+    ],
+    "capitulos": [
+      {
+        "tiempo": "00:00",
+        "segundos": 0,
+        "titulo": "I. Kimpa Vita y el Reino de Kongo en Ruinas",
+        "resumen": "La guerra civil, la ruina de Mbanza Kongo y el despertar espiritual de Dona Beatriz en 1704."
+      },
+      {
+        "tiempo": "01:25",
+        "segundos": 85,
+        "titulo": "II. La Faz Luminosa: Antonianismo, Paz y Dignidad",
+        "resumen": "Su predicación por la paz entre clanes, la dignidad africana y la repoblación de la antigua capital."
+      },
+      {
+        "tiempo": "02:32",
+        "segundos": 152,
+        "titulo": "III. La Tormenta: Misioneros, Reyes y Herejía",
+        "resumen": "El choque frontal con los misioneros capuchinos y el recelo del rey Pedro IV ante su poder moral."
+      },
+      {
+        "tiempo": "03:44",
+        "segundos": 224,
+        "titulo": "IV. El Proceso y el Martirio en la Hoguera (1706)",
+        "resumen": "Su detención, el duro juicio por herejía y su sacrificio el 2 de julio de 1706."
+      },
+      {
+        "tiempo": "04:46",
+        "segundos": 286,
+        "titulo": "V. La Llama Indomable y la Memoria de África",
+        "resumen": "Su paralelismo con Juana de Arco, su monumento en Uíge y su legado de resistencia femenina."
+      }
+    ]
+  },
+  {
     "id": "M0029",
     "slug": "kalunga",
     "nombre": "Kalunga",
